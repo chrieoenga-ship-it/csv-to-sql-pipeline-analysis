@@ -121,3 +121,18 @@ def test_cli_etl_failure_exit_code(settings, source_copy, monkeypatch):
     (source_copy / "customers.csv").write_bytes("customer_id\nC\xe9".encode("latin-1"))
     assert _cli(settings, "etl", "--source", str(source_copy)) == 1
     assert _cli(settings, "validate", "--source", str(source_copy)) == 1
+
+
+def test_sql_runner_prints_a_table(settings, capsys):
+    import importlib.util
+
+    run_etl(settings)
+    spec = importlib.util.spec_from_file_location("run_sql", ROOT / "scripts" / "run_sql.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert module.main(["--db", str(settings.db_path), "SELECT COUNT(*) AS orders FROM orders"]) == 0
+    assert "1020" in capsys.readouterr().out
+    assert module.main(["--db", str(settings.db_path), "--file", str(ROOT / "sql" / "business_questions.sql"),
+                        "--name", "q09_order_status"]) == 0
+    assert "completed" in capsys.readouterr().out
+    assert module.main(["--db", str(settings.db_path), "DELETE FROM orders"]) == 1  # read-only connection

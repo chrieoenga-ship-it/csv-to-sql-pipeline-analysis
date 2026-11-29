@@ -45,7 +45,7 @@ generating reports and charts from the results.
 | Input | 4 CSV files: customers, products, orders, order lines |
 | Output | `database/retail.db` (SQLite), rejected-row files, data-quality report, 25 query results, 7 charts |
 | Commands | `init-db`, `etl`, `validate`, `analyze`, `report`, `test` |
-| Tests | 179 pytest tests, every one on a temporary database |
+| Tests | 180 pytest tests, every one on a temporary database |
 | Measured result | 2,968 valid rows loaded; 49 of 49 injected invalid rows rejected with the expected codes; SQL totals equal to an independent Python calculation to the cent |
 
 ## 2. Business problem
@@ -78,7 +78,7 @@ The pipeline must:
 - **Analysis** — 20 business questions + 5 window-function analyses in plain `.sql` files.
 - **Reporting** — Markdown/JSON/CSV results, insight sentences generated from the data, a data-quality
   report and 7 charts.
-- **Quality** — 179 tests, ruff linting, GitHub Actions on Ubuntu and Windows, Python 3.10 and 3.12.
+- **Quality** — 180 tests, ruff linting, GitHub Actions on Ubuntu and Windows, Python 3.10 and 3.12.
 
 ## 4. Technology
 
@@ -107,7 +107,9 @@ csv-to-sql-pipeline-analysis/
 ├── documentation/                # architecture, data dictionary, methodology, insights, ER diagram
 ├── reports/                      # generated reports, charts and query outputs
 ├── screenshots/                  # evidence used in the case study
-├── scripts/generate_data.py      # seeded synthetic data + oracle
+├── scripts/
+│   ├── generate_data.py          # seeded synthetic data + oracle
+│   └── run_sql.py                # run any SQL on the database (read-only)
 ├── sql/
 │   ├── business_questions.sql    # Q01–Q20
 │   └── advanced_analysis.sql     # A01–A05 (window functions)
@@ -115,7 +117,7 @@ csv-to-sql-pipeline-analysis/
 │   ├── config.py  extract.py  transform.py  validate.py  load.py
 │   ├── pipeline.py  analysis.py  reporting.py  logging_setup.py
 │   └── main.py                   # CLI
-├── tests/                        # 179 tests
+├── tests/                        # 180 tests
 ├── .github/workflows/tests.yml
 ├── pyproject.toml  requirements.txt  requirements-dev.txt  LICENSE
 ```
@@ -210,6 +212,17 @@ Settings live in `config/settings.json`; `ETL_DB_PATH`, `ETL_SOURCE_DIR`, `ETL_R
 
 The data can be regenerated with `python scripts/generate_data.py`.
 
+To run any SQL against the database without installing the sqlite3 command-line tool (read-only connection):
+
+```bash
+python scripts/run_sql.py "SELECT status, COUNT(*) FROM orders GROUP BY status"
+python scripts/run_sql.py --file sql/business_questions.sql --name q03_revenue_by_category
+python scripts/run_sql.py "PRAGMA integrity_check"
+```
+
+Captured output: [screenshots/06_sql_queries.png](screenshots/06_sql_queries.png),
+[screenshots/07_sql_quality_checks.png](screenshots/07_sql_quality_checks.png).
+
 ## 12. ETL results
 
 Measured by running the commands above (logs in [screenshots](screenshots/)):
@@ -296,10 +309,10 @@ ruff check .
 | test_validation.py | 28 | field and cross-record rules, cascades, the 49-row manifest oracle |
 | test_load.py | 12 | constraints, upsert/replace, rollback, rounding, parameter binding |
 | test_analysis.py | 14 | SQL results equal the Python oracle to the cent |
-| test_pipeline.py | 11 | end-to-end runs, run tracking, failures, CLI, reports |
+| test_pipeline.py | 12 | end-to-end runs, run tracking, failures, CLI, reports, SQL runner |
 
 Every test uses a temporary database and temporary output folders; the suite never touches
-`database/retail.db`. Local result: **179 passed** on Python 3.13 and 3.10; `ruff check .` clean.
+`database/retail.db`. Local result: **180 passed** on Python 3.13 and 3.10; `ruff check .` clean.
 
 ## 17. Continuous integration
 
