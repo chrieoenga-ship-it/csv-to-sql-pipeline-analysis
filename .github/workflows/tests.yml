@@ -67,7 +67,7 @@ jobs:
           python -m src.main --db ci.db report
       - name: Check the rejection count
         run: python -c "import json; r = json.load(open('reports/data_quality_report.json')); assert r['rejected_total'] == 49, r['rejected_total']; print('rejected rows:', r['rejected_total'])"
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: pipeline-reports
           path: reports/
