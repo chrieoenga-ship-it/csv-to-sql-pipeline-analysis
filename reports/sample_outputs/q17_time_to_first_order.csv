@@ -1,0 +1,2 @@
+customers_with_orders,min_days,average_days,median_days,max_days,within_30_days
+132,1,339.2,367,929,14

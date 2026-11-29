@@ -1,0 +1,5 @@
+status,orders,share_pct,order_value
+completed,810,79.4,186856.77
+cancelled,93,9.1,26670.91
+pending,63,6.2,15092.84
+refunded,54,5.3,14739.17

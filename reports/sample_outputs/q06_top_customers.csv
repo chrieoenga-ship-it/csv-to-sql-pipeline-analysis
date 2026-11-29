@@ -1,0 +1,11 @@
+customer_id,customer,country,completed_orders,lifetime_value,last_order
+C0107,Mateo Jones,GB,20,7105.69,2025-11-03
+C0018,Emma Taylor,DE,22,4926.97,2025-12-27
+C0039,Ethan Meyer,DE,24,4917.05,2025-12-21
+C0116,Sofia Martin,FR,17,4827.65,2025-12-27
+C0099,Lea Rossi,BE,16,4675.39,2025-12-29
+C0037,Jonas Kelly,NL,16,4642.1,2025-12-30
+C0059,Pablo Muller,FR,17,4619.45,2025-12-23
+C0135,Liam Muller,NL,9,4377.47,2025-11-25
+C0129,Sofia Dubois,GB,24,4117.34,2025-12-28
+C0096,Hugo Bakker,DE,12,3889.98,2025-12-31

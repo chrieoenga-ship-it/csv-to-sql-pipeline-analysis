@@ -1,0 +1,30 @@
+{
+  "database_path": "database/retail.db",
+  "source_dir": "data/raw",
+  "rejected_dir": "data/rejected",
+  "processed_dir": "data/processed",
+  "reports_dir": "reports",
+  "log_dir": "logs",
+
+  "date_formats": ["%Y-%m-%d", "%d/%m/%Y", "%Y/%m/%d", "%d-%m-%Y", "%d %b %Y", "%d %B %Y"],
+  "earliest_date": "2023-01-01",
+
+  "categories": ["Electronics", "Home & Kitchen", "Sports & Outdoors", "Beauty & Personal Care", "Books", "Toys & Games"],
+  "countries": ["BE", "DE", "ES", "FR", "GB", "IE", "IT", "KE", "NL", "PT", "US"],
+
+  "order_statuses": ["completed", "pending", "cancelled", "refunded"],
+  "status_aliases": {"complete": "completed", "canceled": "cancelled", "refund": "refunded"},
+  "payment_methods": ["card", "paypal", "bank_transfer", "cash_on_delivery"],
+  "payment_aliases": {
+    "credit card": "card", "debit card": "card", "credit_card": "card",
+    "pay pal": "paypal",
+    "bank transfer": "bank_transfer", "transfer": "bank_transfer",
+    "cod": "cash_on_delivery", "cash on delivery": "cash_on_delivery"
+  },
+
+  "max_quantity": 100,
+  "max_unit_price": 5000.00,
+  "max_discount_rate": 0.50,
+
+  "revenue_statuses": ["completed"]
+}

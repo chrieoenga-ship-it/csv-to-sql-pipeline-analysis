@@ -1,0 +1,151 @@
+customer_id,first_name,last_name,email,city,country,signup_date
+C0001,  Samuel ,Rossi,samuel.rossi@example.net,Dublin,IE,2025-01-30
+C0002,Aoife,Jones,aoife.jones@example.com,London,GB,2024-03-09
+C0003,Aoife,Russo,AOIFE.RUSSO@EXAMPLE.ORG,,fr,2023-05-17
+C0004,Clara,Kelly,clara.kelly@example.com,Valencia,ES,2025-03-25
+C0005,Daan,Kariuki,daan.kariuki@example.net,Lisbon, PT ,02 Mar 2024
+C0006,Hugo,Brown,hugo.brown@example.net,Toulouse,FR,2023-06-27
+C0007,Pablo,Romano,Pablo.Romano@Example.Org,London,GB,2024-10-25
+C0008,Ethan,Ferrari,ethan.ferrari@example.net,Turin,IT,2023-05-29
+C0009,Elena,Laurent,elena.laurent@example.net,,PT,2024-11-09
+C0010,Max,Brown,max.brown@example.org,Munich,DE,2023-11-26
+C0011,Elias,Odhiambo,elias.odhiambo@example.org,Hamburg,DE,2024-07-18
+C0012,Hannah,Peeters,hannah.peeters@example.net,Utrecht,NL,2023-11-11
+C0013,Grace,Fischer,grace.fischer@example.org,London,GB,2025-04-15
+C0014,Sofia,Smith,SOFIA.SMITH@EXAMPLE.COM,Nantes,FR,2023-11-06
+C0015,Nora,Taylor,nora.taylor@example.com,Lyon,FR,2023-12-19
+C0016,Felix,Mwangi,felix.mwangi@example.org,Valencia,ES,2024-10-17
+C0017,Otieno,  Silva ,otieno.silva@example.org,Mombasa,KE,2024-01-13
+C0018,Emma,Taylor,emma.taylor@example.com,Hamburg,DE,2024-04-12
+C0019,Amara,Kariuki,amara.kariuki@example.net,Barcelona,ES,31-08-2025
+C0020,Wanjiru,Janssens,WANJIRU.JANSSENS@EXAMPLE.COM,Chicago,US,2025-07-18
+C0021,Max,Laurent,max.laurent@example.net,Amsterdam,NL,2024-05-24
+C0022,Julia,Silva,julia.silva@example.org,Dublin,IE,2025-10-11
+C0023,Jonas,Taylor,jonas.taylor@example.net,Toulouse,fr,2023-05-03
+C0024,Amara,Garcia,amara.garcia@example.net,Antwerp,BE,2024-04-06
+C0025,Nora,peeters,nora.peeters@example.com,ROTTERDAM,NL,2025-06-05
+C0026,Zoe,MEYER,zoe.meyer@example.org,Utrecht,NL,2025-07-28
+C0027,Noah,Kariuki,noah.kariuki@example.com,Valencia,ES,2025-08-12
+C0028,Samuel,Silva,samuel.silva@example.net,PORTO,pt,29/03/2025
+C0029,Achieng,Moreau,achieng.moreau@example.com,Mombasa,KE,2023-06-30
+C0030,Chloe,Wilson,chloe.wilson@example.org,London,GB,2024-06-02
+C0031,Hugo,Odhiambo,hugo.odhiambo@example.net,BERLIN,DE,2023-09-23
+C0032,Hannah,Romano,hannah.romano@example.org,Paris,FR,2025-09-27
+C0033,Amara,Mwangi,amara.mwangi@example.org,,NL,2023/01/14
+C0034,Oscar,Bakker,oscar.bakker@example.net,Leeds,GB,2025-02-02
+C0035,Hannah,Odhiambo,hannah.odhiambo@example.net,Berlin,DE,2023-11-10
+C0036,Max,Brown,Max.Brown2@Example.Org,Nantes,FR,2025-08-20
+C0037,Jonas,Kelly,jonas.kelly@example.com,Utrecht,NL,29-07-2024
+C0038,Leo,Garcia,leo.garcia@example.net,Berlin,DE,2025-05-07
+C0039,Ethan,Meyer,ethan.meyer@example.com,Berlin,DE,2024-03-03
+C0040,SOFIA,Taylor,sofia.taylor@example.com,Munich,DE,2023/01/13
+C0041,noah,  Bakker ,noah.bakker@example.com,Lyon,FR,2024-07-02
+C0042,Zoe,Martin,zoe.martin@example.com,Chicago,US,2023-01-20
+C0043,Mia,Smith,mia.smith@example.com,Leeds,GB,2023-11-02
+C0044,Chloe,Meyer,chloe.meyer@example.com,Lyon,FR,2023-08-17
+C0045,  Emma ,Mwangi,emma.mwangi@example.com,Rotterdam,NL,2025-04-28
+C0046,Tiago,Brown, tiago.brown@example.com,Hamburg,de,2024-03-24
+C0047,Oscar,  Navarro ,oscar.navarro@example.com,Hamburg,DE,2023/11/17
+C0048,Elena,Romano,elena.romano@example.org,Leeds,GB,2023-10-03
+C0049,Hugo,Kelly,hugo.kelly@example.com,Turin,IT,2023-10-10
+C0050,Elena,NAVARRO,elena.navarro@example.com,Leeds,GB,2023-08-27
+C0051,Cian,mwangi,cian.mwangi@example.org,Lyon,FR,2023-08-21
+C0052,Pablo,Odhiambo,pablo.odhiambo@example.com,Antwerp,BE,2023/06/12
+C0053,Oscar,Visser,oscar.visser@example.org,,FR,2023-05-26
+C0054,Elena,Smith,elena.smith@example.net,Toulouse,FR,2024-11-14
+C0055,Samuel,Janssens,samuel.janssens@example.com,Utrecht,NL,2024-01-16
+C0056,Pablo,Muller,pablo.muller@example.net,Ghent,BE,2023-07-26
+C0057,Leo,Smith,leo.smith@example.org,Lyon,FR,2025-03-23
+C0058,TIAGO,Garcia,tiago.garcia@example.org,Milan,it,2024-01-28
+C0059,Pablo,Muller,pablo.muller@example.org,TOULOUSE,FR,2023-10-21
+C0060,Hugo,Russo,hugo.russo@example.org,Barcelona, ES ,2025-10-23
+C0061,Mia,  Bakker ,mia.bakker@example.org,Paris,FR,2023-07-06
+C0062,Achieng,Bakker,achieng.bakker@example.com,Leeds,GB,2024-04-20
+C0063,Ines,Ferrari,ines.ferrari@example.com,Utrecht,NL,2023-03-23
+C0064,Elias,Janssens, elias.janssens@example.com,Rome,IT,2023-10-12
+C0065,Sofia,Bakker,sofia.bakker@example.com,HAMBURG, DE ,2024-10-23
+C0066,Achieng,Ferrari,achieng.ferrari@example.com,Turin,IT,2023-11-20
+C0067,Beatriz,Njoroge,beatriz.njoroge@example.org,Toulouse,FR,2023-08-21
+C0068,Zoe,Moreau,zoe.moreau@example.net,Antwerp,BE,2024-04-04
+C0069,achieng,Martin,achieng.martin@example.net,Leeds,GB,2023-10-23
+C0070,Noah,Weber,noah.weber@example.net,Munich,DE,2025-06-11
+C0071,Julia,Ferrari,julia.ferrari@example.org,Nairobi,KE,2024-05-27
+C0072,Felix,Wilson,felix.wilson@example.com,Kisumu,KE,2023-03-22
+C0073,Hugo,Jones,hugo.jones@example.com,ANTWERP,BE,2025-08-29
+C0074,Sofia,Kariuki,sofia.kariuki@example.org,Madrid,ES,2023-09-30
+C0075,Cian,Janssens,cian.janssens@example.com,  London ,GB,2025-03-23
+C0076,HANNAH,Kelly,hannah.kelly@example.org,Ghent,BE,2024-04-29
+C0077,Samuel,Taylor,samuel.taylor@example.com,Manchester,GB,24 Aug 2025
+C0078,Hannah,Dubois,hannah.dubois@example.org,,ES,2025-07-13
+C0079,Ines,Fischer,INES.FISCHER@EXAMPLE.ORG,Paris,FR,2023-05-05
+C0080,Wanjiru,Mwangi,wanjiru.mwangi@example.com,Lyon,FR,2024-09-12
+C0081,Kamau,Costa,kamau.costa@example.org,Amsterdam,NL,2024-08-17
+C0082,Aoife,Odhiambo,aoife.odhiambo@example.net,Berlin, DE ,2025-06-09
+C0083,Oscar,Brown, oscar.brown@example.org,Rome,it,2023-06-05
+C0084,Achieng,Schmidt,achieng.schmidt@example.org,Milan,IT,2025-01-02
+C0085,Pablo,Schmidt, pablo.schmidt@example.com,New York,US,2023-05-26
+C0086,Leo,Taylor,leo.taylor@example.com,Paris,FR,2023-09-05
+C0087,Amara,Meyer,amara.meyer@example.com,Nantes,FR,2024-01-08
+C0088,Marco,Smith,marco.smith@example.com,Manchester,GB,2024-11-23
+C0089,Lucas,Smith,lucas.smith@example.org,,DE,2023/01/26
+C0090,Marco,Russo,marco.russo@example.org,Toulouse,FR,2025-01-21
+C0091,Samuel,Ferrari,SAMUEL.FERRARI@EXAMPLE.NET,Mombasa,KE,2023-11-04
+C0092,Julia,Weber,julia.weber@example.org,London,GB,2023-12-21
+C0093,Hannah,Ferrari,hannah.ferrari@example.org,Amsterdam,NL,2025-05-28
+C0094,Ines,Navarro,ines.navarro@example.net,,IE,2025-10-11
+C0095,Pablo,Dubois,Pablo.Dubois@Example.Org,Brussels,BE,2023-10-23
+C0096,Hugo,Bakker,hugo.bakker@example.com,Hamburg,DE,2024-06-12
+C0097,Aoife,Bakker,aoife.bakker@example.com,Toulouse,FR,2025-09-10
+C0098,Liam,Walsh,liam.walsh@example.org,London, GB ,2023-01-06
+C0099,Lea,Rossi,LEA.ROSSI@EXAMPLE.ORG,BRUSSELS,BE,2023-03-15
+C0100,Otieno,Moreau,otieno.moreau@example.net,Madrid,ES,2023-04-07
+C0101,Beatriz,Navarro,beatriz.navarro@example.com,,GB,2025-07-27
+C0102,Liam,Lopez,liam.lopez@example.com,Nantes,FR,2025-09-23
+C0103,Ethan,Silva,ethan.silva@example.org,Paris,FR,2024-06-02
+C0104,Mateo,laurent,mateo.laurent@example.com,nairobi,KE,2025-03-05
+C0105,Emma,weber,emma.weber@example.com,Hamburg,DE,2024-01-14
+C0106,jonas,Rossi,jonas.rossi@example.org,Chicago,US,2023-08-09
+C0107,  Mateo ,Jones,mateo.jones@example.net,Manchester,GB,2023/12/07
+C0108,Samuel,Visser,samuel.visser@example.net,Milan,IT,2023-03-06
+C0109,Lea,Janssens,lea.janssens@example.com,Nantes,FR,2025-08-02
+C0110,Lotte,Mwangi,lotte.mwangi@example.com,MUNICH,DE,22/08/2024
+C0111,DAAN,Garcia,daan.garcia@example.org,Dublin,IE,2024-04-05
+C0112,Liam,JONES,liam.jones@example.net,valencia,ES,2023-11-24
+C0113,hannah,Moreau,Hannah.Moreau@Example.Org,Lyon,FR,2024-02-26
+C0114,Tiago,Visser,tiago.visser@example.com,Lyon,FR,2023-02-02
+C0115,Amara,Smith,amara.smith@example.net,Utrecht,nl,2023-12-19
+C0116,Sofia,Martin,sofia.martin@example.net,Nantes,FR,2023/03/22
+C0117,Lea,JANSSENS,lea.janssens@example.net,Turin,IT,2024-01-31
+C0118,Ines,Romano,ines.romano@example.org,Kisumu,KE,2024-03-07
+C0119,Marco,Santos,marco.santos@example.com,London,GB,2024-06-17
+C0120,Tiago,Smith,tiago.smith@example.net,Paris,FR,2024-11-07
+C0121,samuel,Moreau,samuel.moreau@example.com,kisumu,KE,20/11/2024
+C0122,Liam,Kelly,Liam.Kelly@Example.Org,Brussels,BE,2025-06-29
+C0123,liam,Njoroge,liam.njoroge@example.com,manchester,GB,2023/01/11
+C0124,  Felix ,Peeters,felix.peeters@example.com,Toulouse,FR,2023-08-15
+C0125,Otieno,Dubois,otieno.dubois@example.org,Lyon,FR,2025-10-07
+C0126,Elena,Peeters,ELENA.PEETERS@EXAMPLE.COM,, DE ,2023-08-27
+C0127,Emma,Martin,emma.martin@example.com,Nantes,FR,2023-12-01
+C0128,Lucas,Walsh,lucas.walsh@example.com,Lisbon,pt,2024-08-24
+C0129,Sofia,Dubois,sofia.dubois@example.org,Leeds,GB,2024-11-13
+C0130,Lea,Bernard,lea.bernard@example.net,Cork,ie,2023-12-01
+C0131,  Amara ,Muller,amara.muller@example.net,Lyon,FR,2023-05-12
+C0132,Clara,Martin,clara.martin@example.org,Manchester,GB,2025-05-30
+C0133,Wanjiru,Ferrari,wanjiru.ferrari@example.net,Berlin,DE,2023-09-01
+C0134,Clara,Santos,clara.santos@example.org,Barcelona,ES,2024-12-31
+C0135,Liam,Muller,liam.muller@example.com,Rotterdam,NL,2023/02/08
+C0136,  Nora ,Kelly,nora.kelly@example.org,Valencia,ES,2024-07-16
+C0137,Otieno,Muller,Otieno.Muller@Example.Com,Porto,PT,2023-08-26
+C0138,Kamau,Navarro,kamau.navarro@example.com,Barcelona,ES,2024-08-25
+C0139,Max,Rossi,max.rossi@example.net,Turin,IT,2025-10-22
+C0140,  Achieng ,bakker,achieng.bakker@example.net,Amsterdam,NL,2025-06-19
+C0141,Max,Russo,max.russo@example.net,Toulouse,FR,2025-04-09
+C0142,Leo,Ferrari,leo.ferrari@example.org,,KE,2025-10-04
+C0143,Mia,Visser,mia.visser@example.net,Barcelona,ES,2024-08-31
+C0144,Max,Weber,max.weber@example.net,Rome,IT,2024-09-20
+C0145,Felix,Jones,felix.jones@example.net,,FR,2025-07-12
+C0146,Elena,Smith,elena.smith@example.org,Munich,DE,2023-01-19
+C0147,Hannah,Meyer,hannah.meyer@example.org,Amsterdam,NL,2024-07-16
+C0148,Otieno,Weber,otieno.weber@example.com,Berlin,DE,2024-11-01
+C0149,  Lucas ,Weber,lucas.weber@example.net,Dublin,IE,2024-10-28
+C0150,Hannah,Janssens,hannah.janssens@example.org,Lyon,fr,2023-04-21

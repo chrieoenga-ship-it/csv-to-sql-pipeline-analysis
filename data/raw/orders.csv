@@ -1,0 +1,1021 @@
+order_id,customer_id,order_date,status,payment_method
+O00001,C0039,2025-01-01,completed,card
+O00002,C0047,2025-01-01,completed,card
+O00003,C0136,2025-01-01,refunded,paypal
+O00004,C0100,2025-01-03,pending,CARD
+O00005,C0128,2025-01-03,completed,card
+O00006,C0114,2025-01-03,cancelled,card
+O00007,C0127,2025-01-03,completed,bank_transfer
+O00008,C0146,2025-01-04,completed,bank_transfer
+O00009,C0063,06 Jan 2025,completed,paypal
+O00010,C0112,2025-01-06,completed,bank_transfer
+O00011,C0037,2025-01-07,COMPLETED,card
+O00012,C0129,2025-01-07,completed,bank_transfer
+O00013,C0128,2025-01-08,completed,card
+O00014,C0123,2025-01-08,completed,card
+O00015,C0039,2025-01-08,COMPLETED,card
+O00016,C0039,2025-01-08,completed,card
+O00017,C0116,2025-01-09,completed,Credit Card
+O00018,C0130,2025-01-10,completed,bank_transfer
+O00019,C0016,2025-01-10,refunded,Bank Transfer
+O00020,C0064,2025-01-12,COMPLETED,paypal
+O00021,C0067,2025-01-12,Completed,bank_transfer
+O00022,C0016,12-01-2025,COMPLETED,paypal
+O00023,C0049,2025-01-13,COMPLETED,paypal
+O00024,C0138,2025-01-13,completed,bank_transfer
+O00025,C0015,2025-01-13,COMPLETED,card
+O00026,C0105,2025-01-13,pending,paypal
+O00027,C0076,2025-01-13,CANCELLED,card
+O00028,C0064,2025-01-14,completed,card
+O00029,C0018,2025-01-14,Completed,paypal
+O00030,C0003,2025-01-14,completed,bank_transfer
+O00031,C0065,2025-01-14,completed,card
+O00032,C0107,2025-01-14,completed,Credit Card
+O00033,C0099,2025-01-15,completed,cash_on_delivery
+O00034,C0063,2025-01-15,completed,CARD
+O00035,C0066,2025-01-15,completed,card
+O00036,C0067,2025-01-15,complete,paypal
+O00037,C0018,2025-01-16,Completed,card
+O00038,C0011,2025-01-16,pending,paypal
+O00039,C0106,2025-01-16,completed,cash_on_delivery
+O00040,C0120,2025-01-17,completed,paypal
+O00041,C0089,2025-01-17,completed,card
+O00042,C0056,2025-01-17,pending,card
+O00043,C0066,2025-01-17,completed,card
+O00044,C0119,2025-01-18,completed,card
+O00045,C0105,2025-01-18,completed,card
+O00046,C0116,2025-01-19,completed,card
+O00047,C0029,2025-01-19,completed,card
+O00048,C0043,2025-01-20,completed,card
+O00049,C0051,2025-01-20,completed,debit card
+O00050,C0087,2025-01-21,refunded,bank_transfer
+O00051,C0035,2025-01-22,Completed,cash_on_delivery
+O00052,C0010,2025-01-22,completed,paypal
+O00053,C0090,2025-01-22,COMPLETED,bank_transfer
+O00054,C0064,2025-01-25,completed,cash_on_delivery
+O00055,C0107,2025-01-25,completed,card
+O00056,C0012,2025-01-26,completed,CARD
+O00057,C0150,2025-01-26,completed,cash_on_delivery
+O00058,C0107,2025-01-27,complete,card
+O00059,C0035,2025-01-27,completed,paypal
+O00060,C0024,2025-01-28,completed,card
+O00061,C0016,2025-01-28,Refunded,paypal
+O00062,C0080,2025-01-29,complete,COD
+O00063,C0061,2025-01-29,completed,card
+O00064,C0095,2025-01-29,pending,card
+O00065,C0041,2025-01-29,pending,card
+O00066,C0149,2025-01-29,completed,card
+O00067,C0126,2025-01-30,cancelled,card
+O00068,C0067,2025-01-31,completed,paypal
+O00069,C0147,2025-01-31,completed,card
+O00070,C0006,2025-01-31,completed,card
+O00071,C0105,2025-02-01,cancelled,bank_transfer
+O00072,C0050,2025-02-01,COMPLETED,cash_on_delivery
+O00073,C0002,2025-02-02,completed,paypal
+O00074,C0014,2025-02-02,completed,cash_on_delivery
+O00075,C0041,2025-02-02,completed,card
+O00076,C0080,2025-02-02,completed,card
+O00077,C0041,2025-02-03,refunded,bank_transfer
+O00078,C0014,2025-02-04,completed,card
+O00079,C0091,2025-02-05,completed,card
+O00080,C0063,2025-02-05,completed,card
+O00081,C0129,2025-02-06,completed,card
+O00082,C0003,2025-02-06,pending,card
+O00083,C0002,2025-02-07,completed,card
+O00084,C0149,07-02-2025,completed,bank_transfer
+O00085,C0135,2025-02-07,completed,CARD
+O00086,C0017,2025-02-07,cancelled,paypal
+O00087,C0035,2025-02-07,completed,card
+O00088,C0024,2025-02-08,completed,card
+O00089,C0014,2025-02-08,COMPLETED,paypal
+O00090,C0011,2025-02-09,completed,card
+O00091,C0107,2025-02-10,completed,card
+O00092,C0098,2025-02-10,completed,card
+O00093,C0110,2025-02-10,cancelled,cash_on_delivery
+O00094,C0039,2025-02-10,completed,card
+O00095,C0063,2025-02-11,Refunded,PayPal
+O00096,C0126,2025-02-13,COMPLETED,card
+O00097,C0039,14-02-2025,Completed,card
+O00098,C0086,14/02/2025,completed,card
+O00099,C0098,2025-02-14,completed,card
+O00100,C0018,2025-02-14,Completed,card
+O00101,C0041,2025-02-15,cancelled,card
+O00102,C0099,2025-02-15,COMPLETED,paypal
+O00103,C0128,2025-02-15,Completed,card
+O00104,C0017,2025-02-15,Completed,cash_on_delivery
+O00105,C0134,2025-02-15,cancelled,debit card
+O00106,C0018,2025/02/15,Completed,card
+O00107,C0018,2025-02-16,completed,card
+O00108,C0085,2025-02-16,completed,bank_transfer
+O00109,C0100,2025-02-16,completed,bank_transfer
+O00110,C0011,2025/02/16,completed,CARD
+O00111,C0037,2025/02/16,completed,cash_on_delivery
+O00112,C0071,2025-02-17,CANCELLED,bank_transfer
+O00113,C0039,2025-02-18,completed,card
+O00114,C0012,2025-02-19,completed,card
+O00115,C0068,2025-02-19,refunded,cash_on_delivery
+O00116,C0030,2025/02/19,completed,cash_on_delivery
+O00117,C0014,20-02-2025,completed,cash_on_delivery
+O00118,C0114,20/02/2025,completed,bank_transfer
+O00119,C0061,2025-02-20,completed,card
+O00120,C0066,2025-02-21,cancelled,card
+O00121,C0061,21-02-2025,completed,card
+O00122,C0079,2025-02-23,cancelled,card
+O00123,C0128,2025-02-23,completed,card
+O00124,C0129,2025-02-24,cancelled,card
+O00125,C0061,2025-02-24,completed,PayPal
+O00126,C0012,2025-02-24,pending,paypal
+O00127,C0098,2025-02-25,completed,card
+O00128,C0066,2025-02-26,completed,paypal
+O00129,C0066,2025-02-28,completed,card
+O00130,C0043,2025-02-28,completed,bank_transfer
+O00131,C0116,2025-03-01,completed,card
+O00132,C0011,01 Mar 2025,completed,paypal
+O00133,C0008,2025-03-01,cancelled,card
+O00134,C0041,2025-03-02,completed,card
+O00135,C0015,2025-03-02,Completed,card
+O00136,C0047,2025-03-03,completed,paypal
+O00137,C0085,2025-03-04,completed,card
+O00138,C0116,2025-03-04,cancelled,card
+O00139,C0039,2025-03-05,completed,bank_transfer
+O00140,C0012,2025-03-05,completed,card
+O00141,C0100,2025-03-05,completed,card
+O00142,C0051,2025-03-07,completed,paypal
+O00143,C0128,2025-03-07,completed,card
+O00144,C0107,2025-03-07,completed,card
+O00145,C0123,2025-03-07,refunded,paypal
+O00146,C0043,2025-03-08,pending,card
+O00147,C0055,2025-03-08,completed,Credit Card
+O00148,C0105,2025-03-08,completed,paypal
+O00149,C0116,2025-03-09,completed,card
+O00150,C0119,2025-03-09,completed,card
+O00151,C0051,2025-03-10,refunded,card
+O00152,C0063,10 Mar 2025,complete,bank_transfer
+O00153,C0006,2025-03-10,cancelled,cash_on_delivery
+O00154,C0063,2025-03-11,cancelled,bank_transfer
+O00155,C0128,2025-03-11,completed,Bank Transfer
+O00156,C0001,2025-03-11,completed,bank_transfer
+O00157,C0128,2025-03-12,completed,paypal
+O00158,C0133,2025-03-13,complete,bank_transfer
+O00159,C0130,2025-03-13,Completed,paypal
+O00160,C0005,2025-03-13,completed,PayPal
+O00161,C0024,2025-03-14,completed,paypal
+O00162,C0081,2025-03-14,completed,paypal
+O00163,C0058,2025-03-14,complete,card
+O00164,C0001,2025-03-14,completed,COD
+O00165,C0113,2025-03-15,completed,paypal
+O00166,C0003,2025-03-15,refunded,paypal
+O00167,C0096,2025-03-15,Completed,card
+O00168,C0056,2025-03-15,Canceled,bank_transfer
+O00169,C0143,2025-03-16,completed,card
+O00170,C0100,2025-03-16,completed,paypal
+O00171,C0118,2025-03-16,completed,card
+O00172,C0080,2025-03-18,complete,Pay Pal
+O00173,C0135,2025-03-19,completed,bank_transfer
+O00174,C0053,2025-03-19,completed,bank_transfer
+O00175,C0016,2025-03-19,completed,cash_on_delivery
+O00176,C0128,2025-03-19,completed,card
+O00177,C0129,2025-03-19,completed,paypal
+O00178,C0041,2025-03-19,cancelled,card
+O00179,C0130,2025-03-21,completed,cash_on_delivery
+O00180,C0066,2025-03-21,complete,card
+O00181,C0112,2025-03-21,completed,paypal
+O00182,C0024,2025-03-21,completed,bank_transfer
+O00183,C0049,22-03-2025,COMPLETED,card
+O00184,C0015,2025-03-22,completed,paypal
+O00185,C0110,2025-03-23,completed,cash_on_delivery
+O00186,C0085,2025-03-24,completed,CARD
+O00187,C0001,2025-03-24,completed,card
+O00188,C0076,2025-03-25,completed,paypal
+O00189,C0090,2025-03-27,pending,cash_on_delivery
+O00190,C0099,27-03-2025,completed,paypal
+O00191,C0043,2025-03-27,completed,card
+O00192,C0150,2025-03-27,COMPLETED,paypal
+O00193,C0149,2025-03-27,cancelled,CARD
+O00194,C0100,2025-03-28,Refunded,Credit Card
+O00195,C0123,2025-03-28,completed,paypal
+O00196,C0123,2025-03-30,refunded,paypal
+O00197,C0114,2025-03-31,completed,bank_transfer
+O00198,C0099,2025-03-31,completed,PayPal
+O00199,C0129,2025-03-31,completed,card
+O00200,C0066,2025-03-31,Canceled,card
+O00201,C0144,2025-04-01,completed,debit card
+O00202,C0081,01/04/2025,completed,card
+O00203,C0119,2025-04-01,completed,card
+O00204,C0043,2025-04-03,completed,card
+O00205,C0116,2025-04-03,completed,paypal
+O00206,C0076,2025-04-03,pending,bank_transfer
+O00207,C0059,03-04-2025,pending,card
+O00208,C0099,2025-04-03,completed,card
+O00209,C0134,2025-04-04,complete,paypal
+O00210,C0001,2025-04-04,completed,Credit Card
+O00211,C0088,2025-04-04,completed,paypal
+O00212,C0112,2025-04-04,completed,card
+O00213,C0099,2025-04-04,completed,paypal
+O00214,C0131,2025-04-05,completed,card
+O00215,C0065,05/04/2025,completed,card
+O00216,C0018,05-04-2025,completed,card
+O00217,C0130,2025-04-06,completed,card
+O00218,C0096,2025-04-06,complete,card
+O00219,C0037,2025-04-06,completed,bank_transfer
+O00220,C0043,2025-04-07,refunded,card
+O00221,C0079,2025/04/08,completed,paypal
+O00222,C0061,2025-04-08,completed,Pay Pal
+O00223,C0057,2025-04-08,pending,card
+O00224,C0018,2025-04-09,cancelled,CARD
+O00225,C0144,2025-04-09,completed,card
+O00226,C0135,2025-04-09,COMPLETED,card
+O00227,C0011,2025-04-09,Completed,debit card
+O00228,C0096,2025-04-09,completed,card
+O00229,C0138,2025-04-09,completed,card
+O00230,C0065,2025-04-10,completed,paypal
+O00231,C0017,2025-04-10,COMPLETED,bank_transfer
+O00232,C0039,2025-04-10,completed,card
+O00233,C0141,2025-04-11,completed,Credit Card
+O00234,C0068,12 Apr 2025,refunded,paypal
+O00235,C0099,2025-04-12,pending,bank_transfer
+O00236,C0067,2025-04-12,cancelled,paypal
+O00237,C0090,2025-04-13,completed,card
+O00238,C0116,2025-04-13,completed,card
+O00239,C0083,13/04/2025,complete,card
+O00240,C0011,2025-04-14,pending,card
+O00241,C0047,2025-04-14,pending,Credit Card
+O00242,C0134,2025-04-14,completed,card
+O00243,C0138,2025-04-15,cancelled,bank_transfer
+O00244,C0037,2025-04-15,Completed,card
+O00245,C0063,2025-04-16,completed,card
+O00246,C0039,2025-04-16,cancelled,card
+O00247,C0041,2025-04-16,completed,bank_transfer
+O00248,C0133,2025-04-17,refunded,card
+O00249,C0128,2025-04-18,completed,Pay Pal
+O00250,C0007,2025-04-18,refunded,card
+O00251,C0065,2025-04-19,completed,card
+O00252,C0009,2025-04-19,completed,CARD
+O00253,C0035,2025-04-19,pending,paypal
+O00254,C0126,2025-04-19,completed,bank_transfer
+O00255,C0146,20 Apr 2025,completed,paypal
+O00256,C0049,2025-04-21,completed,paypal
+O00257,C0106,2025-04-21,completed,cash_on_delivery
+O00258,C0092,2025-04-22,completed,card
+O00259,C0035,2025-04-22,completed,Pay Pal
+O00260,C0112,2025-04-23,completed,card
+O00261,C0018,2025-04-24,completed,cash_on_delivery
+O00262,C0030,2025-04-24,completed,paypal
+O00263,C0062,2025-04-24,completed,paypal
+O00264,C0076,2025-04-24,completed,card
+O00265,C0079,2025-04-29,complete,card
+O00266,C0104,30 Apr 2025,completed,debit card
+O00267,C0007,2025-04-30,completed,card
+O00268,C0035,2025-04-30,completed,bank_transfer
+O00269,C0081,2025-04-30,Refunded,bank_transfer
+O00270,C0143,2025-04-30,completed,debit card
+O00271,C0071,2025-05-01,pending,card
+O00272,C0041,2025-05-01,completed,card
+O00273,C0143,2025-05-01,completed,card
+O00274,C0138,2025-05-01,COMPLETED,cash_on_delivery
+O00275,C0072,2025-05-02,pending,paypal
+O00276,C0128,2025-05-02,completed,cash_on_delivery
+O00277,C0096,2025-05-02,completed,cash_on_delivery
+O00278,C0089,2025-05-02,completed,debit card
+O00279,C0051,2025-05-03,completed,card
+O00280,C0112,2025-05-05,Completed,paypal
+O00281,C0117,2025-05-06,CANCELLED,paypal
+O00282,C0012,2025-05-06,completed,card
+O00283,C0113,2025/05/06,completed,paypal
+O00284,C0066,2025-05-06,completed,card
+O00285,C0085,2025-05-07,completed,paypal
+O00286,C0039,2025-05-07,completed,card
+O00287,C0086,2025-05-07,completed,paypal
+O00288,C0001,2025-05-07,completed,card
+O00289,C0051,2025-05-07,completed,paypal
+O00290,C0133,2025-05-08,completed,paypal
+O00291,C0061,2025-05-08,completed,card
+O00292,C0047,2025-05-08,completed,card
+O00293,C0039,2025-05-08,pending,bank_transfer
+O00294,C0035,2025-05-09,refunded,paypal
+O00295,C0039,2025-05-09,completed,paypal
+O00296,C0017,2025-05-09,completed,card
+O00297,C0044,2025-05-10,refunded,cash_on_delivery
+O00298,C0035,2025-05-10,cancelled,cash_on_delivery
+O00299,C0050,2025/05/11,completed,Credit Card
+O00300,C0039,2025-05-12,completed,card
+O00301,C0037,2025-05-12,completed,bank_transfer
+O00302,C0014,2025-05-12,CANCELLED,paypal
+O00303,C0017,2025-05-12,completed,card
+O00304,C0107,2025-05-13,completed,debit card
+O00305,C0096,2025-05-13,completed,card
+O00306,C0079,2025-05-13,completed,paypal
+O00307,C0104,2025-05-14,COMPLETED,card
+O00308,C0099,2025-05-14,completed,card
+O00309,C0017,2025-05-14,refunded,debit card
+O00310,C0043,2025-05-16,completed,paypal
+O00311,C0137,2025-05-16,completed,card
+O00312,C0050,2025-05-16,pending,card
+O00313,C0110,2025-05-17,completed,bank_transfer
+O00314,C0043,17 May 2025,completed,card
+O00315,C0129,2025-05-17,completed,cash_on_delivery
+O00316,C0035,2025-05-17,Completed,paypal
+O00317,C0088,2025-05-18,pending,card
+O00318,C0130,2025-05-18,completed,card
+O00319,C0079,2025-05-18,completed,card
+O00320,C0017,2025-05-18,completed,card
+O00321,C0098,2025-05-18,completed,bank_transfer
+O00322,C0010,2025-05-19,complete,paypal
+O00323,C0033,2025-05-19,completed,cash_on_delivery
+O00324,C0039,2025-05-19,completed,card
+O00325,C0061,2025-05-19,cancelled,paypal
+O00326,C0043,2025-05-20,completed,card
+O00327,C0011,2025-05-20,completed,paypal
+O00328,C0129,2025-05-20,completed,card
+O00329,C0075,21 May 2025,completed,card
+O00330,C0049,2025-05-21,complete,bank_transfer
+O00331,C0015,2025-05-22,completed,card
+O00332,C0064,2025-05-22,completed,card
+O00333,C0039,2025-05-22,refunded,cash_on_delivery
+O00334,C0007,2025-05-22,completed,card
+O00335,C0024,22 May 2025,completed,card
+O00336,C0129,2025-05-23,completed,card
+O00337,C0039,24 May 2025,complete,card
+O00338,C0006,26/05/2025,cancelled,cash_on_delivery
+O00339,C0137,2025-05-26,pending,paypal
+O00340,C0043,2025-05-27,completed,card
+O00341,C0035,2025-05-27,completed,card
+O00342,C0037,2025-05-28,completed,paypal
+O00343,C0024,2025-05-29,completed,card
+O00344,C0059,2025/05/29,completed,card
+O00345,C0075,2025-05-29,COMPLETED,bank_transfer
+O00346,C0040,2025-05-30,completed,card
+O00347,C0086,2025/05/30,pending,bank_transfer
+O00348,C0112,2025-05-31,completed,paypal
+O00349,C0128,2025-05-31,completed,card
+O00350,C0035,2025-05-31,completed,CARD
+O00351,C0084,2025-06-01,pending,card
+O00352,C0043,2025-06-01,completed,bank_transfer
+O00353,C0120,2025-06-01,completed,paypal
+O00354,C0061,2025-06-02,completed,card
+O00355,C0066,2025-06-02,completed,card
+O00356,C0011,2025-06-03,pending,Credit Card
+O00357,C0100,2025-06-03,refunded,paypal
+O00358,C0123,2025-06-03,completed,card
+O00359,C0017,2025-06-03,completed,card
+O00360,C0041,2025-06-03,completed,cash_on_delivery
+O00361,C0017,2025-06-03,completed,card
+O00362,C0113,05 Jun 2025,completed,card
+O00363,C0037,2025-06-05,cancelled,paypal
+O00364,C0100,2025-06-05,completed,card
+O00365,C0051,2025-06-05,completed,PayPal
+O00366,C0043,2025-06-05,completed,card
+O00367,C0041,2025-06-05,completed,paypal
+O00368,C0051,2025-06-05,cancelled,card
+O00369,C0071,2025-06-06,completed,card
+O00370,C0059,2025/06/06,COMPLETED,cash_on_delivery
+O00371,C0017,2025/06/07,completed,card
+O00372,C0003,2025-06-07,completed,paypal
+O00373,C0016,08 Jun 2025,pending,Pay Pal
+O00374,C0095,2025-06-08,completed,card
+O00375,C0141,2025-06-09,completed,card
+O00376,C0017,09/06/2025,completed,paypal
+O00377,C0011,2025-06-09,completed,bank_transfer
+O00378,C0028,2025-06-09,refunded,bank_transfer
+O00379,C0038,2025-06-10,completed,bank_transfer
+O00380,C0113,11/06/2025,completed,transfer
+O00381,C0130,2025-06-11,completed,paypal
+O00382,C0089,11-06-2025,completed,card
+O00383,C0029,2025-06-12,cancelled,card
+O00384,C0079,2025-06-12,completed,card
+O00385,C0119,2025-06-12,completed,bank_transfer
+O00386,C0141,2025-06-13,completed,paypal
+O00387,C0051,2025-06-13,COMPLETED,paypal
+O00388,C0135,2025-06-13,completed,card
+O00389,C0028,2025-06-14,completed,debit card
+O00390,C0113,2025-06-14,completed,card
+O00391,C0070,2025-06-14,pending,debit card
+O00392,C0003,2025-06-15,completed,card
+O00393,C0043,2025-06-15,completed,paypal
+O00394,C0041,2025-06-15,cancelled,paypal
+O00395,C0039,2025-06-15,CANCELLED,paypal
+O00396,C0035,16/06/2025,cancelled,card
+O00397,C0040,2025-06-17,completed,card
+O00398,C0008,2025-06-18,COMPLETED,CARD
+O00399,C0051,2025-06-18,completed,PayPal
+O00400,C0126,2025-06-18,completed,cash_on_delivery
+O00401,C0135,19 Jun 2025,completed,card
+O00402,C0070,2025-06-19,completed,card
+O00403,C0059,2025-06-19,completed,card
+O00404,C0105,2025/06/19,completed,paypal
+O00405,C0106,2025-06-19,completed,card
+O00406,C0043,2025-06-20,pending,card
+O00407,C0075,2025-06-20,cancelled,cash_on_delivery
+O00408,C0002,2025-06-21,Completed,bank_transfer
+O00409,C0107,2025-06-21,completed,card
+O00410,C0002,2025-06-22,completed,card
+O00411,C0127,2025-06-22,pending,card
+O00412,C0051,2025-06-22,COMPLETED,card
+O00413,C0089,2025-06-23,completed,paypal
+O00414,C0089,2025-06-23,completed,paypal
+O00415,C0128,2025-06-23,completed,CARD
+O00416,C0107,2025-06-23,completed,card
+O00417,C0082,2025-06-24,completed,card
+O00418,C0065,2025-06-25,cancelled,card
+O00419,C0043,2025-06-25,completed,bank_transfer
+O00420,C0014,25-06-2025,refund,paypal
+O00421,C0041,2025-06-26,completed,card
+O00422,C0033,2025-06-28,completed,paypal
+O00423,C0129,2025-06-28,completed,COD
+O00424,C0072,2025-06-28,completed,paypal
+O00425,C0096,2025-06-29,completed,paypal
+O00426,C0051,2025-06-29,COMPLETED,transfer
+O00427,C0144,2025-06-29,refunded,card
+O00428,C0043,2025-06-29,complete,paypal
+O00429,C0075,2025-06-30,COMPLETED,card
+O00430,C0093,2025-06-30,completed,card
+O00431,C0095,02-07-2025,refunded,paypal
+O00432,C0144,2025-07-02,completed,bank_transfer
+O00433,C0116,2025-07-02,completed,card
+O00434,C0010,03-07-2025,completed,Pay Pal
+O00435,C0129,2025-07-03,completed,bank_transfer
+O00436,C0059,2025-07-03,completed,paypal
+O00437,C0085,2025-07-03,completed,bank_transfer
+O00438,C0064,2025-07-03,pending,paypal
+O00439,C0015,2025-07-03,CANCELLED,bank_transfer
+O00440,C0107,2025-07-05,complete,cash_on_delivery
+O00441,C0134,2025-07-05,completed,card
+O00442,C0018,2025-07-05,completed,card
+O00443,C0003,2025/07/06,completed,card
+O00444,C0099,2025-07-07,completed,Pay Pal
+O00445,C0089,2025-07-07,Refunded,cash_on_delivery
+O00446,C0004,2025/07/07,completed,card
+O00447,C0003,2025-07-07,completed,paypal
+O00448,C0037,08 Jul 2025,complete,paypal
+O00449,C0123,2025-07-08,completed,card
+O00450,C0098,2025-07-09,completed,card
+O00451,C0066,2025-07-10,completed,PayPal
+O00452,C0104,11/07/2025,Completed,card
+O00453,C0061,2025-07-11,completed,debit card
+O00454,C0029,2025-07-11,completed,paypal
+O00455,C0039,2025-07-11,Completed,card
+O00456,C0105,2025-07-13,completed,bank_transfer
+O00457,C0039,2025-07-14,completed,card
+O00458,C0072,2025-07-14,completed,paypal
+O00459,C0090,2025-07-14,completed,card
+O00460,C0047,2025-07-15,pending,debit card
+O00461,C0011,2025-07-15,cancelled,paypal
+O00462,C0018,2025-07-15,Completed,card
+O00463,C0129,16/07/2025,completed,card
+O00464,C0099,2025-07-17,completed,transfer
+O00465,C0076,2025-07-17,completed,card
+O00466,C0016,2025-07-18,completed,cash_on_delivery
+O00467,C0134,2025-07-18,completed,paypal
+O00468,C0003,2025-07-18,COMPLETED,paypal
+O00469,C0024,2025-07-19,CANCELLED,card
+O00470,C0051,2025-07-20,completed,card
+O00471,C0029,2025-07-20,COMPLETED,card
+O00472,C0129,2025-07-20,completed,paypal
+O00473,C0099,2025-07-20,cancelled,card
+O00474,C0018,2025-07-21,completed,card
+O00475,C0090,2025-07-21,completed,bank_transfer
+O00476,C0065,2025-07-21,completed,card
+O00477,C0014,2025-07-21,cancelled,card
+O00478,C0096,22/07/2025,completed,paypal
+O00479,C0113,2025-07-22,completed,cash_on_delivery
+O00480,C0008,2025-07-23,pending,bank_transfer
+O00481,C0039,2025-07-24,completed,paypal
+O00482,C0116,2025-07-24,complete,paypal
+O00483,C0080,2025-07-24,cancelled,card
+O00484,C0141,2025-07-24,completed,cash_on_delivery
+O00485,C0107,2025-07-24,completed,bank_transfer
+O00486,C0018,2025-07-25,completed,debit card
+O00487,C0087,2025-07-25,completed,cash_on_delivery
+O00488,C0033,26/07/2025,refunded,paypal
+O00489,C0028,2025-07-26,completed,card
+O00490,C0133,2025-07-26,COMPLETED,card
+O00491,C0117,2025-07-26,COMPLETED,card
+O00492,C0017,2025/07/27,pending,cash_on_delivery
+O00493,C0030,2025-07-27,completed,card
+O00494,C0128,2025-07-27,pending,paypal
+O00495,C0099,2025-07-29,completed,paypal
+O00496,C0137,29 Jul 2025,pending,card
+O00497,C0007,2025-07-31,completed,paypal
+O00498,C0078,2025-07-31,completed,card
+O00499,C0136,2025-07-31,completed,card
+O00500,C0107,2025-07-31,completed,paypal
+O00501,C0017,2025-08-02,pending,paypal
+O00502,C0080,02 Aug 2025,completed,paypal
+O00503,C0117,2025-08-03,completed,debit card
+O00504,C0051,2025-08-03,completed,card
+O00505,C0014,2025-08-03,complete,Bank Transfer
+O00506,C0066,2025-08-04,completed,Credit Card
+O00507,C0066,2025-08-04,cancelled,cash_on_delivery
+O00508,C0082,2025/08/05,completed,card
+O00509,C0070,2025-08-05,Canceled,paypal
+O00510,C0130,2025-08-07,completed,Credit Card
+O00511,C0018,2025-08-07,pending,card
+O00512,C0117,2025-08-07,completed,paypal
+O00513,C0080,2025-08-07,completed,paypal
+O00514,C0056,07/08/2025,COMPLETED,card
+O00515,C0005,2025-08-08,completed,PayPal
+O00516,C0090,2025-08-08,completed,card
+O00517,C0147,2025-08-09,completed,card
+O00518,C0070,10/08/2025,refunded,card
+O00519,C0063,2025-08-10,completed,paypal
+O00520,C0133,2025-08-10,cancelled,card
+O00521,C0039,2025-08-12,completed,Pay Pal
+O00522,C0128,2025-08-12,cancelled,paypal
+O00523,C0080,2025-08-12,Refunded,PayPal
+O00524,C0026,2025-08-12,completed,Bank Transfer
+O00525,C0081,2025-08-12,completed,card
+O00526,C0016,2025-08-12,completed,cash_on_delivery
+O00527,C0013,2025-08-13,Completed,paypal
+O00528,C0128,2025-08-13,completed,cash_on_delivery
+O00529,C0107,2025-08-13,completed,bank_transfer
+O00530,C0133,2025-08-13,refunded,card
+O00531,C0116,2025-08-13,completed,bank_transfer
+O00532,C0076,2025-08-14,completed,Bank Transfer
+O00533,C0090,2025-08-14,completed,cash_on_delivery
+O00534,C0007,2025-08-14,completed,paypal
+O00535,C0017,2025-08-14,completed,Bank Transfer
+O00536,C0068,2025/08/14,Completed,card
+O00537,C0050,2025-08-14,completed,card
+O00538,C0099,2025-08-14,cancelled,cash_on_delivery
+O00539,C0114,2025-08-15,completed,card
+O00540,C0001,2025-08-15,refunded,card
+O00541,C0081,2025-08-15,completed,CARD
+O00542,C0014,2025-08-15,completed,card
+O00543,C0041,15 Aug 2025,completed,debit card
+O00544,C0061,2025/08/16,completed,card
+O00545,C0011,16 Aug 2025,completed,card
+O00546,C0045,2025-08-17,completed,paypal
+O00547,C0126,2025-08-17,completed,paypal
+O00548,C0061,2025-08-17,completed,card
+O00549,C0128,2025-08-17,completed,paypal
+O00550,C0041,2025-08-18,completed,PayPal
+O00551,C0070,2025-08-19,completed,card
+O00552,C0059,2025-08-19,completed,card
+O00553,C0134,2025-08-20,completed,card
+O00554,C0116,2025-08-22,COMPLETED,COD
+O00555,C0035,2025-08-22,cancelled,cash_on_delivery
+O00556,C0068,2025-08-23,completed,card
+O00557,C0016,2025-08-23,completed,paypal
+O00558,C0107,2025-08-24,completed,card
+O00559,C0075,2025-08-24,completed,paypal
+O00560,C0123,2025-08-24,completed,card
+O00561,C0059,2025/08/25,completed,paypal
+O00562,C0116,2025-08-26,completed,PayPal
+O00563,C0107,2025-08-26,completed,paypal
+O00564,C0123,2025-08-27,refunded,cash_on_delivery
+O00565,C0063,2025-08-27,completed,paypal
+O00566,C0026,2025-08-28,completed,card
+O00567,C0116,2025-08-31,completed,paypal
+O00568,C0036,2025-08-31,completed,bank_transfer
+O00569,C0043,2025-08-31,completed,card
+O00570,C0038,2025-08-31,completed,card
+O00571,C0133,2025-09-01,completed,bank_transfer
+O00572,C0129,2025-09-01,completed,paypal
+O00573,C0144,2025-09-01,completed,paypal
+O00574,C0107,2025-09-02,COMPLETED,Credit Card
+O00575,C0029,2025-09-02,completed,Credit Card
+O00576,C0133,2025-09-02,completed,paypal
+O00577,C0035,2025-09-02,cancelled,card
+O00578,C0017,02 Sep 2025,completed,debit card
+O00579,C0070,2025-09-03,completed,paypal
+O00580,C0024,2025-09-03,cancelled,card
+O00581,C0129,2025-09-04,cancelled,bank_transfer
+O00582,C0001,2025-09-04,pending,card
+O00583,C0105,2025-09-04,completed,card
+O00584,C0081,05 Sep 2025,completed,paypal
+O00585,C0081,2025-09-05,completed,paypal
+O00586,C0076,2025-09-06,completed,card
+O00587,C0101,2025-09-06,complete,card
+O00588,C0067,2025-09-06,refunded,card
+O00589,C0134,2025-09-06,completed,cash_on_delivery
+O00590,C0117,2025-09-06,completed,card
+O00591,C0141,2025-09-06,cancelled,card
+O00592,C0026,2025-09-07,completed,card
+O00593,C0126,2025-09-07,completed,paypal
+O00594,C0030,2025-09-08,completed,card
+O00595,C0039,08-09-2025,completed,card
+O00596,C0115,2025-09-08,completed,card
+O00597,C0077,2025-09-08,completed,card
+O00598,C0123,2025-09-08,completed,card
+O00599,C0109,09/09/2025,cancelled,card
+O00600,C0030,09-09-2025,Completed,debit card
+O00601,C0129,2025-09-09,completed,paypal
+O00602,C0048,10-09-2025,completed,card
+O00603,C0018,2025-09-11,completed,cash_on_delivery
+O00604,C0020,2025-09-12,cancelled,card
+O00605,C0064,12/09/2025,completed,card
+O00606,C0027,2025-09-12,completed,paypal
+O00607,C0118,2025-09-12,completed,cash_on_delivery
+O00608,C0030,2025-09-12,completed,card
+O00609,C0055,2025-09-12,completed,card
+O00610,C0133,2025-09-13,completed,paypal
+O00611,C0076,2025-09-13,completed,card
+O00612,C0099,2025-09-13,cancelled,Pay Pal
+O00613,C0123,2025-09-13,Refunded,PayPal
+O00614,C0129,2025-09-14,completed,Pay Pal
+O00615,C0140,2025-09-14,completed,card
+O00616,C0141,2025/09/15,completed,card
+O00617,C0018,2025-09-15,completed,paypal
+O00618,C0130,15/09/2025,completed,Cash on Delivery
+O00619,C0127,2025-09-15,completed,paypal
+O00620,C0041,2025-09-16,completed,cash_on_delivery
+O00621,C0061,2025-09-16,completed,debit card
+O00622,C0041,2025-09-16,completed,paypal
+O00623,C0137,2025-09-16,completed,card
+O00624,C0117,2025-09-16,completed,bank_transfer
+O00625,C0036,2025-09-18,completed,card
+O00626,C0107,20/09/2025,completed,cash_on_delivery
+O00627,C0143,2025-09-20,COMPLETED,card
+O00628,C0061,20/09/2025,completed,paypal
+O00629,C0037,2025-09-21,completed,paypal
+O00630,C0041,2025-09-21,completed,paypal
+O00631,C0012,2025-09-21,completed,cash_on_delivery
+O00632,C0119,2025-09-21,completed,card
+O00633,C0018,2025-09-22,completed,card
+O00634,C0079,2025-09-22,Canceled,paypal
+O00635,C0063,2025-09-23,completed,card
+O00636,C0009,2025-09-23,completed,card
+O00637,C0066,2025-09-24,completed,Cash on Delivery
+O00638,C0098,2025-09-24,refunded,card
+O00639,C0124,2025/09/24,completed,paypal
+O00640,C0028,24-09-2025,completed,paypal
+O00641,C0129,2025-09-24,pending,card
+O00642,C0141,2025-09-26,refunded,bank_transfer
+O00643,C0146,2025-09-26,cancelled,card
+O00644,C0107,26/09/2025,refunded,paypal
+O00645,C0036,2025-09-28,completed,card
+O00646,C0055,2025-09-28,cancelled,paypal
+O00647,C0004,2025-09-29,completed,card
+O00648,C0085,2025-09-29,completed,bank_transfer
+O00649,C0029,2025-09-29,pending,card
+O00650,C0082,2025-09-29,complete,bank_transfer
+O00651,C0013,2025-10-01,completed,debit card
+O00652,C0039,2025-10-01,completed,PayPal
+O00653,C0099,2025-10-01,completed,card
+O00654,C0068,2025-10-01,completed,paypal
+O00655,C0066,2025-10-02,completed,card
+O00656,C0043,2025-10-02,Pending,card
+O00657,C0112,02/10/2025,completed,card
+O00658,C0099,2025-10-03,completed,card
+O00659,C0112,2025-10-03,completed,card
+O00660,C0055,2025-10-04,complete,card
+O00661,C0144,2025-10-04,Refunded,paypal
+O00662,C0082,2025-10-04,completed,bank_transfer
+O00663,C0024,2025-10-06,completed,card
+O00664,C0063,2025-10-07,completed,card
+O00665,C0010,2025-10-07,cancelled,card
+O00666,C0058,07/10/2025,completed,card
+O00667,C0062,2025-10-07,completed,paypal
+O00668,C0039,2025-10-07, pending ,cash_on_delivery
+O00669,C0123,2025-10-07,completed,card
+O00670,C0105,2025-10-08,completed,card
+O00671,C0077,2025-10-08,completed,paypal
+O00672,C0073,2025-10-09,refunded,bank_transfer
+O00673,C0102,2025-10-09,completed,paypal
+O00674,C0107,2025-10-09,completed,card
+O00675,C0059,2025-10-10,completed,card
+O00676,C0058,2025-10-10,completed,CARD
+O00677,C0037,2025/10/10,completed,paypal
+O00678,C0018,2025-10-10,completed,card
+O00679,C0127,2025-10-10,completed,bank_transfer
+O00680,C0107,2025-10-11, pending ,card
+O00681,C0110,2025-10-11,cancelled,card
+O00682,C0018,2025-10-11,cancelled,Pay Pal
+O00683,C0024,2025-10-11,CANCELLED,card
+O00684,C0037,2025-10-11,completed,bank_transfer
+O00685,C0125,2025-10-11,pending,card
+O00686,C0107,2025-10-11,completed,card
+O00687,C0135,2025-10-12,completed,card
+O00688,C0147,2025-10-12,completed,card
+O00689,C0003,2025-10-13,completed,paypal
+O00690,C0105,2025-10-13,completed,cash_on_delivery
+O00691,C0086,2025-10-13,completed,paypal
+O00692,C0059,2025-10-13,completed,card
+O00693,C0116,13-10-2025,completed,card
+O00694,C0146,2025-10-13,Completed,card
+O00695,C0093,13 Oct 2025,cancelled,card
+O00696,C0039,2025-10-14,completed,card
+O00697,C0075,2025-10-14,completed,paypal
+O00698,C0022,2025-10-16,completed,card
+O00699,C0073,2025-10-16,completed,paypal
+O00700,C0129,2025-10-16,completed,Credit Card
+O00701,C0038,2025-10-16,COMPLETED,card
+O00702,C0012,2025-10-17,completed,Pay Pal
+O00703,C0026,2025-10-17,complete,card
+O00704,C0029,2025-10-18,completed,debit card
+O00705,C0035,2025-10-19,completed,paypal
+O00706,C0020,2025-10-19,cancelled,paypal
+O00707,C0002,2025-10-19,completed,card
+O00708,C0065,2025-10-19,completed,card
+O00709,C0059,2025-10-19,completed,paypal
+O00710,C0059,2025-10-19,cancelled,bank_transfer
+O00711,C0003,2025-10-20,completed,card
+O00712,C0019,20 Oct 2025,cancelled,card
+O00713,C0125,2025-10-21,completed,card
+O00714,C0106,2025-10-22,completed,bank_transfer
+O00715,C0070,2025-10-22,completed,paypal
+O00716,C0007,22-10-2025,completed,card
+O00717,C0018,2025-10-22,completed,paypal
+O00718,C0076,2025-10-23,completed,paypal
+O00719,C0129,2025-10-23,completed,debit card
+O00720,C0039,2025-10-23,completed,card
+O00721,C0105,2025-10-24,completed,Bank Transfer
+O00722,C0141,2025-10-24,completed,card
+O00723,C0138,2025-10-25,CANCELLED,paypal
+O00724,C0129,2025-10-25,completed,card
+O00725,C0084,2025-10-25,completed,card
+O00726,C0044,2025-10-25,completed,card
+O00727,C0105,2025-10-25,completed,card
+O00728,C0144,2025-10-26,completed,paypal
+O00729,C0022,26-10-2025,completed,card
+O00730,C0120,2025-10-26,cancelled,debit card
+O00731,C0142,2025-10-26,completed,card
+O00732,C0123,2025-10-27,completed,card
+O00733,C0059,2025-10-27,completed,card
+O00734,C0070,2025-10-27,refunded,card
+O00735,C0070,2025-10-27,completed,paypal
+O00736,C0012,2025-10-28,completed,paypal
+O00737,C0105,2025/10/29,refunded,card
+O00738,C0020,2025-10-29,completed,cash_on_delivery
+O00739,C0029,2025-10-31,completed,card
+O00740,C0050,2025-10-31,completed,bank_transfer
+O00741,C0017,2025-11-01,completed,card
+O00742,C0093,2025-11-01,completed,card
+O00743,C0107,2025-11-01,completed,card
+O00744,C0051,2025-11-01,completed,card
+O00745,C0100,2025-11-02,completed,card
+O00746,C0098,2025-11-02,completed,debit card
+O00747,C0098,2025-11-02,Refunded,bank_transfer
+O00748,C0059,2025-11-03,completed,cash_on_delivery
+O00749,C0107,2025-11-03,completed,paypal
+O00750,C0047,2025-11-03,cancelled,bank_transfer
+O00751,C0135,2025-11-03,completed,paypal
+O00752,C0093,2025-11-03,pending,card
+O00753,C0059,2025-11-03,completed,card
+O00754,C0063,2025-11-04,completed,card
+O00755,C0056,2025-11-04,completed,paypal
+O00756,C0012,2025-11-04,completed,card
+O00757,C0099,2025-11-04,CANCELLED,paypal
+O00758,C0070,2025-11-05,completed,Credit Card
+O00759,C0115,2025-11-05,completed,card
+O00760,C0027,2025-11-05,completed,bank_transfer
+O00761,C0030,2025/11/05,completed,paypal
+O00762,C0017,2025-11-05,completed,paypal
+O00763,C0102,2025-11-05,pending,bank_transfer
+O00764,C0116,2025/11/05,completed,card
+O00765,C0059,2025-11-05,completed,card
+O00766,C0015,2025-11-05,completed,bank_transfer
+O00767,C0105,2025-11-06,completed,card
+O00768,C0026,2025-11-06,completed,paypal
+O00769,C0070,2025-11-06,completed,paypal
+O00770,C0102,2025-11-06,cancelled,card
+O00771,C0133,07 Nov 2025,completed,cash_on_delivery
+O00772,C0115,2025-11-07,cancelled,card
+O00773,C0020,2025-11-07,completed,bank_transfer
+O00774,C0082,2025-11-07,completed,card
+O00775,C0026,2025-11-08,Canceled,card
+O00776,C0018,2025-11-08,completed,cash_on_delivery
+O00777,C0077,2025-11-08,Completed,paypal
+O00778,C0119,2025-11-09,pending,card
+O00779,C0059,2025-11-09,completed,paypal
+O00780,C0016,2025-11-09,pending,paypal
+O00781,C0139,2025-11-10,completed,paypal
+O00782,C0090,2025-11-10,completed,paypal
+O00783,C0085,2025-11-10,completed,card
+O00784,C0083,2025-11-10,completed,CARD
+O00785,C0064,2025-11-10,completed,card
+O00786,C0141,2025-11-11,completed,card
+O00787,C0141,2025-11-12,completed,card
+O00788,C0065,2025-11-12,completed,cash_on_delivery
+O00789,C0053,2025-11-12,completed,card
+O00790,C0035,2025-11-13,pending,card
+O00791,C0014,2025-11-13,completed,card
+O00792,C0066,2025-11-13,pending,paypal
+O00793,C0087,2025-11-14,completed,paypal
+O00794,C0066,2025-11-14,cancelled,Credit Card
+O00795,C0014,2025-11-14,completed,paypal
+O00796,C0055,2025/11/14,completed,paypal
+O00797,C0035,2025-11-15,completed,card
+O00798,C0096,2025-11-15,completed,card
+O00799,C0061,2025-11-15,completed,card
+O00800,C0076,2025-11-16,completed,card
+O00801,C0135,2025-11-16,completed,card
+O00802,C0015,2025-11-16,completed,paypal
+O00803,C0089,2025-11-16,Canceled,card
+O00804,C0133,2025-11-16,refunded,card
+O00805,C0125,2025-11-16,completed,card
+O00806,C0027,2025-11-17,completed,paypal
+O00807,C0102,2025-11-17,completed,card
+O00808,C0127,17-11-2025,completed,paypal
+O00809,C0128,18-11-2025,completed,debit card
+O00810,C0051,2025-11-18,completed,paypal
+O00811,C0078,2025-11-18,complete,card
+O00812,C0033,18 Nov 2025,Canceled,card
+O00813,C0063,19-11-2025,completed,card
+O00814,C0030,2025-11-19,completed,card
+O00815,C0101,2025-11-19,refunded,card
+O00816,C0014,2025-11-19,completed,card
+O00817,C0070,2025-11-19,completed,bank_transfer
+O00818,C0116,2025-11-19,completed,paypal
+O00819,C0099,2025-11-20,pending,card
+O00820,C0067,2025-11-20,completed,cash_on_delivery
+O00821,C0037,2025-11-20,completed,Credit Card
+O00822,C0046,2025-11-20,completed,bank_transfer
+O00823,C0004,2025-11-20,completed,cash_on_delivery
+O00824,C0035,2025-11-20,pending,card
+O00825,C0116,2025-11-21,completed,transfer
+O00826,C0130,2025-11-21,completed,card
+O00827,C0066,2025-11-21,completed,paypal
+O00828,C0095,2025-11-21,completed,paypal
+O00829,C0012,2025-11-21,completed,Credit Card
+O00830,C0126,2025-11-22,complete,cash_on_delivery
+O00831,C0130,2025-11-22,completed,cash_on_delivery
+O00832,C0070,22-11-2025,completed,CARD
+O00833,C0029,2025-11-22,completed,card
+O00834,C0053,22 Nov 2025,pending,cash_on_delivery
+O00835,C0085,2025-11-23,completed,cash_on_delivery
+O00836,C0035,2025-11-23,completed,paypal
+O00837,C0032,2025-11-23,Completed,card
+O00838,C0059,2025-11-23,completed,cash_on_delivery
+O00839,C0028,2025-11-24,completed,paypal
+O00840,C0144,2025-11-24,complete,bank_transfer
+O00841,C0016,2025-11-24,complete,paypal
+O00842,C0107,2025-11-24,pending,card
+O00843,C0110,2025-11-24,completed,card
+O00844,C0017,2025-11-24,completed,card
+O00845,C0090,2025-11-25,completed,card
+O00846,C0129,2025-11-25,completed,card
+O00847,C0026,2025-11-25,completed,bank_transfer
+O00848,C0026,2025-11-25,pending,paypal
+O00849,C0135,2025-11-25,completed,card
+O00850,C0101,2025-11-25,pending,card
+O00851,C0067,2025-11-26,completed,card
+O00852,C0141,2025-11-26,completed,card
+O00853,C0125,2025-11-26,completed,card
+O00854,C0061,2025-11-27,completed,card
+O00855,C0011,2025-11-27,completed,card
+O00856,C0129,2025-11-27,cancelled,paypal
+O00857,C0061,2025-11-27,completed,paypal
+O00858,C0026,2025-11-27,completed,card
+O00859,C0043,2025-11-27,completed,card
+O00860,C0119,2025/11/28,completed,bank_transfer
+O00861,C0037,2025-11-28,cancelled,card
+O00862,C0050,2025-11-29,refunded,paypal
+O00863,C0118,2025-11-29,completed,card
+O00864,C0036,2025-11-29,completed,bank_transfer
+O00865,C0060,2025-11-29,completed,paypal
+O00866,C0009,2025-11-30,Completed,paypal
+O00867,C0039,2025-11-30,completed,cash_on_delivery
+O00868,C0014,2025-11-30,completed,card
+O00869,C0029,2025-11-30,completed,card
+O00870,C0036,2025-11-30,completed,bank_transfer
+O00871,C0123,2025-12-01,completed,transfer
+O00872,C0041,2025-12-01,completed,paypal
+O00873,C0018,2025/12/01,completed,paypal
+O00874,C0112,2025-12-01,completed,paypal
+O00875,C0101,2025-12-02,completed,bank_transfer
+O00876,C0060,2025-12-02,completed,card
+O00877,C0119,2025-12-02,completed,paypal
+O00878,C0012,2025-12-02,pending,Credit Card
+O00879,C0073,2025-12-02,completed,bank_transfer
+O00880,C0126,2025-12-02,completed,CARD
+O00881,C0029,02/12/2025,completed,Credit Card
+O00882,C0043,2025-12-02,completed,debit card
+O00883,C0115,2025-12-02,completed,card
+O00884,C0133,2025-12-03,pending,card
+O00885,C0026,2025-12-03,completed,card
+O00886,C0129,03/12/2025,completed,card
+O00887,C0037,2025-12-04,completed,bank_transfer
+O00888,C0113,2025-12-04,Completed,card
+O00889,C0110,2025-12-04,Completed,paypal
+O00890,C0129,2025-12-05,completed,paypal
+O00891,C0147,2025-12-05,completed,card
+O00892,C0027,2025-12-05,completed,CARD
+O00893,C0129,2025-12-05,completed,card
+O00894,C0133,2025-12-06,completed,paypal
+O00895,C0113,2025-12-07,completed,card
+O00896,C0041,07/12/2025,completed,card
+O00897,C0123,07 Dec 2025,COMPLETED,card
+O00898,C0138,2025-12-07,completed,paypal
+O00899,C0090,2025-12-07,completed,card
+O00900,C0093,2025-12-07,completed,paypal
+O00901,C0099,2025-12-08,completed,Credit Card
+O00902,C0128,2025-12-08,completed,bank_transfer
+O00903,C0078,2025-12-08,refunded,card
+O00904,C0026,2025-12-08,completed,card
+O00905,C0128,2025-12-08,cancelled,Pay Pal
+O00906,C0070,08-12-2025,refunded,paypal
+O00907,C0109,2025-12-09,cancelled,card
+O00908,C0096,2025-12-09,completed,paypal
+O00909,C0056,2025-12-10,completed,card
+O00910,C0060,2025-12-10,completed,card
+O00911,C0026,2025-12-10,completed,card
+O00912,C0058,10-12-2025,completed,CARD
+O00913,C0082,2025-12-11,cancelled,paypal
+O00914,C0018,2025-12-11,completed,card
+O00915,C0059,2025-12-11,completed,card
+O00916,C0077,2025-12-11,completed,paypal
+O00917,C0018,2025-12-12,completed,card
+O00918,C0112,2025-12-12,completed,PayPal
+O00919,C0025,2025-12-12,completed,card
+O00920,C0099,2025-12-13,cancelled,paypal
+O00921,C0142,2025-12-13,Completed,bank_transfer
+O00922,C0049,2025-12-13,completed,card
+O00923,C0130,2025-12-13,completed,Credit Card
+O00924,C0018,2025-12-13,completed,paypal
+O00925,C0056,2025-12-13,completed,card
+O00926,C0076,2025-12-13,completed,paypal
+O00927,C0044,2025-12-14,complete,card
+O00928,C0078,2025-12-14,COMPLETED,card
+O00929,C0071,2025-12-14,completed,card
+O00930,C0117,2025-12-14,refunded,card
+O00931,C0078,2025-12-14,completed,CARD
+O00932,C0070,2025-12-15,cancelled,Credit Card
+O00933,C0028,2025-12-15,completed,card
+O00934,C0116,2025-12-15,refunded,card
+O00935,C0117,2025-12-15,completed,card
+O00936,C0041,15/12/2025,completed,paypal
+O00937,C0056,2025-12-15,COMPLETED,bank_transfer
+O00938,C0141,2025-12-15,completed,card
+O00939,C0105,15/12/2025,cancelled,paypal
+O00940,C0001,15-12-2025,completed,card
+O00941,C0063,2025-12-15,completed,card
+O00942,C0015,2025-12-15,completed,card
+O00943,C0002,2025-12-16,completed,card
+O00944,C0130,2025-12-16,pending,card
+O00945,C0090,2025-12-16,completed,card
+O00946,C0026,2025-12-16,refunded,cash_on_delivery
+O00947,C0136,2025/12/17,completed,paypal
+O00948,C0039,2025-12-17,completed,bank_transfer
+O00949,C0099,17 Dec 2025,completed,paypal
+O00950,C0010,2025-12-17,cancelled,card
+O00951,C0106,2025-12-17,completed,bank_transfer
+O00952,C0081,18/12/2025,completed,card
+O00953,C0037,2025-12-18,completed,card
+O00954,C0150,2025-12-18, pending ,card
+O00955,C0096,18 Dec 2025,completed,paypal
+O00956,C0110,18/12/2025,completed,card
+O00957,C0020,2025-12-18,completed,paypal
+O00958,C0037,2025-12-19,completed,card
+O00959,C0089,19 Dec 2025,cancelled,card
+O00960,C0063,2025-12-19,completed,card
+O00961,C0150,2025-12-19,refunded,card
+O00962,C0060,2025-12-20,completed,paypal
+O00963,C0066,2025-12-20,Completed,card
+O00964,C0043,20 Dec 2025,completed,card
+O00965,C0116,2025-12-20,cancelled,card
+O00966,C0049,2025-12-20,complete,paypal
+O00967,C0117,2025-12-21,completed,transfer
+O00968,C0039,2025-12-21,completed,card
+O00969,C0037,2025-12-21,completed,card
+O00970,C0128,2025-12-21,completed,card
+O00971,C0083,2025-12-21,completed,card
+O00972,C0096,2025-12-21,completed,cash_on_delivery
+O00973,C0012,2025-12-21,completed,card
+O00974,C0063,2025-12-21,COMPLETED,cash_on_delivery
+O00975,C0038,22-12-2025,completed,card
+O00976,C0129,2025-12-22,completed,PayPal
+O00977,C0129,2025-12-22,completed,card
+O00978,C0026,2025-12-22,complete,card
+O00979,C0043,2025-12-22,completed,paypal
+O00980,C0101,2025-12-22,completed,card
+O00981,C0078,2025-12-23,completed,transfer
+O00982,C0067,2025-12-23,completed,cash_on_delivery
+O00983,C0105,2025-12-23,completed,card
+O00984,C0028,2025-12-23,completed,bank_transfer
+O00985,C0022,2025-12-23,completed,paypal
+O00986,C0084,2025-12-23,completed,card
+O00987,C0059,2025/12/23,completed,debit card
+O00988,C0087,2025-12-23,completed,bank_transfer
+O00989,C0070,2025-12-24,completed,paypal
+O00990,C0008,2025-12-25,completed,paypal
+O00991,C0027,2025-12-25,completed,debit card
+O00992,C0012,2025-12-25,refunded,PayPal
+O00993,C0039,2025-12-25,cancelled,paypal
+O00994,C0018,27/12/2025,completed,paypal
+O00995,C0012,2025-12-27,cancelled,paypal
+O00996,C0112,2025-12-27,completed,card
+O00997,C0116,2025-12-27,completed,paypal
+O00998,C0099,27 Dec 2025,completed,card
+O00999,C0052,2025-12-27,cancelled,COD
+O01000,C0003,2025-12-27,cancelled,card
+O01001,C0063,2025-12-27,completed,card
+O01002,C0129,2025-12-28,completed,paypal
+O01003,C0106,2025-12-28,completed,paypal
+O01004,C0065,2025-12-28,completed,PayPal
+O01005,C0095,2025-12-28,completed,paypal
+O01006,C0133,2025-12-28,completed,card
+O01007,C0047,2025-12-28,completed,card
+O01008,C0099,2025-12-29,completed,card
+O01009,C0075,2025-12-29,pending,bank_transfer
+O01010,C0014,2025/12/29,completed,paypal
+O01011,C0013,2025-12-29,completed,card
+O01012,C0022,2025-12-30,completed,card
+O01013,C0150,2025-12-30,completed,card
+O01014,C0037,30/12/2025,completed,paypal
+O01015,C0135,2025-12-30,Canceled,card
+O01016,C0096,2025-12-31,completed,card
+O01017,C0068,2025-12-31,completed,card
+O01018,C0107,2025-12-31,refunded,bank_transfer
+O01019,C0070,2025-12-31,pending,Credit Card
+O01020,C0125,2025-12-31,completed,paypal

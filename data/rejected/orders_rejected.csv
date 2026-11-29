@@ -1,0 +1,12 @@
+source_row,record_key,error_codes,messages,order_id,customer_id,order_date,status,payment_method
+1021,O09001,E_FK_CUSTOMER,customer C9999 does not exist,O09001,C9999,2025-05-05,completed,card
+1022,O09002,E_FK_CUSTOMER,customer C0151 was rejected,O09002,C0151,2025-05-06,completed,card
+1023,O09003,E_INVALID_STATUS,"status 'shipped' is not one of cancelled, completed, pending, refunded",O09003,C0001,2025-05-07,shipped,card
+1024,O09004,E_INVALID_PAYMENT_METHOD,"payment_method 'crypto' is not one of bank_transfer, card, cash_on_delivery, paypal",O09004,C0001,2025-05-08,completed,crypto
+1025,O09005,E_FUTURE_DATE,order_date 2030-01-10 is in the future,O09005,C0001,2030-01-10,pending,card
+1026,O09006,E_ORDER_BEFORE_SIGNUP,order_date 2025-01-27 is before the customer's signup 2025-01-30,O09006,C0001,2025-01-27,completed,paypal
+1027,O09007,E_DATE_OUT_OF_RANGE,order_date 2022-12-31 is before 2023-01-01,O09007,C0001,2022-12-31,completed,card
+1028,O09008,E_MISSING_VALUE,status is required,O09008,C0001,2025-06-01,,card
+1029,O09009,E_ORDER_NO_ITEMS,order O09009 has no valid order lines,O09009,C0001,2025-06-02,completed,card
+1030,O09010,E_ORDER_NO_ITEMS,order O09010 has no valid order lines,O09010,C0002,2025-06-03,completed,card
+1031,O00010,E_DUPLICATE_RECORD,exact duplicate of row 10,O00010,C0112,2025-01-06,completed,bank_transfer

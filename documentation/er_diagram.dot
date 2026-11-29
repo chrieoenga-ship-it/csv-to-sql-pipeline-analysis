@@ -1,0 +1,72 @@
+digraph ER {
+  graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.5, ranksep=0.9, fontname="DejaVu Sans"];
+  node  [shape=plaintext, fontname="DejaVu Sans", fontsize=10];
+  edge  [color="#666666", fontname="DejaVu Sans", fontsize=9, fontcolor="#666666", arrowhead=crow, arrowtail=tee, dir=both];
+
+  customers [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#257de0" colspan="2"><font color="white"><b>customers</b></font></td></tr>
+    <tr><td align="left"><b>customer_id</b></td><td align="left">TEXT PK  C####</td></tr>
+    <tr><td align="left">first_name</td><td align="left">TEXT NOT NULL</td></tr>
+    <tr><td align="left">last_name</td><td align="left">TEXT NOT NULL</td></tr>
+    <tr><td align="left">email</td><td align="left">TEXT UNIQUE</td></tr>
+    <tr><td align="left">city</td><td align="left">TEXT NULL</td></tr>
+    <tr><td align="left">country</td><td align="left">TEXT ISO-2</td></tr>
+    <tr><td align="left">signup_date</td><td align="left">TEXT ISO date</td></tr>
+  </table>>];
+
+  orders [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#257de0" colspan="2"><font color="white"><b>orders</b></font></td></tr>
+    <tr><td align="left"><b>order_id</b></td><td align="left">TEXT PK  O#####</td></tr>
+    <tr><td align="left">customer_id</td><td align="left">TEXT FK</td></tr>
+    <tr><td align="left">order_date</td><td align="left">TEXT ISO date</td></tr>
+    <tr><td align="left">status</td><td align="left">CHECK IN (4)</td></tr>
+    <tr><td align="left">payment_method</td><td align="left">CHECK IN (4)</td></tr>
+  </table>>];
+
+  order_items [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#257de0" colspan="2"><font color="white"><b>order_items</b></font></td></tr>
+    <tr><td align="left"><b>order_id</b></td><td align="left">TEXT PK, FK</td></tr>
+    <tr><td align="left"><b>line_number</b></td><td align="left">INTEGER PK &gt;= 1</td></tr>
+    <tr><td align="left">product_id</td><td align="left">TEXT FK</td></tr>
+    <tr><td align="left">quantity</td><td align="left">INTEGER 1-100</td></tr>
+    <tr><td align="left">unit_price_cents</td><td align="left">INTEGER &gt; 0</td></tr>
+    <tr><td align="left">discount_bp</td><td align="left">INTEGER 0-5000</td></tr>
+  </table>>];
+
+  products [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#257de0" colspan="2"><font color="white"><b>products</b></font></td></tr>
+    <tr><td align="left"><b>product_id</b></td><td align="left">TEXT PK  P###</td></tr>
+    <tr><td align="left">product_name</td><td align="left">TEXT UNIQUE</td></tr>
+    <tr><td align="left">category</td><td align="left">TEXT NOT NULL</td></tr>
+    <tr><td align="left">unit_price_cents</td><td align="left">INTEGER &gt; 0</td></tr>
+  </table>>];
+
+  etl_runs [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#666666" colspan="2"><font color="white"><b>etl_runs</b></font></td></tr>
+    <tr><td align="left"><b>run_id</b></td><td align="left">TEXT PK</td></tr>
+    <tr><td align="left">started_at / finished_at</td><td align="left">TEXT</td></tr>
+    <tr><td align="left">source_dir, mode</td><td align="left">TEXT</td></tr>
+    <tr><td align="left">status</td><td align="left">running|success|failed</td></tr>
+    <tr><td align="left">duration_s, stats_json, error</td><td align="left">REAL, TEXT</td></tr>
+  </table>>];
+
+  rejected_records [label=<
+  <table border="0" cellborder="1" cellspacing="0" cellpadding="5" color="#c9ced4">
+    <tr><td bgcolor="#666666" colspan="2"><font color="white"><b>rejected_records</b></font></td></tr>
+    <tr><td align="left"><b>id</b></td><td align="left">INTEGER PK</td></tr>
+    <tr><td align="left">run_id</td><td align="left">TEXT FK</td></tr>
+    <tr><td align="left">entity, source_file, row_number</td><td align="left">TEXT, INT</td></tr>
+    <tr><td align="left">record_key, error_codes</td><td align="left">TEXT</td></tr>
+    <tr><td align="left">messages, raw_record</td><td align="left">TEXT (JSON)</td></tr>
+  </table>>];
+
+  customers -> orders [label="places  1 : N"];
+  orders -> order_items [label="contains  1 : N"];
+  products -> order_items [label="sold in  1 : N"];
+  etl_runs -> rejected_records [label="logs  1 : N"];
+}

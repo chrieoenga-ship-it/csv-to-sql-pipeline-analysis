@@ -1,0 +1,12 @@
+source_row,record_key,error_codes,messages,customer_id,first_name,last_name,email,country,signup_date,city
+151,C0151,E_MISSING_VALUE,email is required,C0151,Ana,Pereira,,PT,2024-03-02,Lisbon
+152,C0152,E_INVALID_EMAIL,email 'tom.hale@' is not a valid address,C0152,Tom,Hale,tom.hale@,GB,2024-04-10,Leeds
+153,C0153,E_INVALID_COUNTRY,country 'XX' is not a served market,C0153,Rita,Okafor,rita.okafor@example.com,XX,2024-05-01,Lagos
+154,C0154,E_FUTURE_DATE,signup_date 2031-01-15 is in the future,C0154,Ben,Carter,ben.carter@example.org,US,2031-01-15,Boston
+155,C0155,E_INVALID_DATE,signup_date '31/02/2025' is not a valid date,C0155,Ivy,Lamb,ivy.lamb@example.net,IE,31/02/2025,Cork
+156,C0156,E_MISSING_VALUE,first_name is required,C0156,,Novak,j.novak@example.com,DE,2024-02-02,Berlin
+157,CUST157,E_INVALID_ID,customer_id 'CUST157' does not match the expected format,CUST157,Omar,Haddad,omar.haddad@example.com,FR,2024-06-06,Paris
+158,C0005,E_DUPLICATE_RECORD,exact duplicate of row 5,C0005,Daan,Kariuki,daan.kariuki@example.net,PT,2024-03-02,Lisbon
+159,C0010,E_DUPLICATE_KEY,customer_id C0010 already used in row 10 with different values,C0010,Different,Person,different.person@example.com,IT,2024-01-20,Rome
+160,C0158,E_DUPLICATE_EMAIL,email 'aoife.russo@example.org' already used in row 3,C0158,Eva,Lind,aoife.russo@example.org,BE,2024-07-07,Ghent
+161,C0159,E_MALFORMED_ROW,8 values for 7 columns,C0159,Max,Rhee,max.rhee@example.com,PT,2024-08-08,Porto

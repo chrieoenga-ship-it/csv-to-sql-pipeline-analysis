@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "customers": 150,
+    "products": 36,
+    "orders": 1020,
+    "order_items": 1762
+  },
+  "customers_without_orders": 18,
+  "completed_orders": 810,
+  "completed_revenue": {
+    "gross_cents": 19578750,
+    "discount_cents": 893073,
+    "net_cents": 18685677
+  },
+  "average_completed_order_value_cents": 23069,
+  "orders_by_status": {
+    "cancelled": {
+      "orders": 93,
+      "net_cents": 2667091
+    },
+    "completed": {
+      "orders": 810,
+      "net_cents": 18685677
+    },
+    "pending": {
+      "orders": 63,
+      "net_cents": 1509284
+    },
+    "refunded": {
+      "orders": 54,
+      "net_cents": 1473917
+    }
+  },
+  "net_cents_by_category": {
+    "Beauty & Personal Care": 1477674,
+    "Books": 1234497,
+    "Electronics": 6324952,
+    "Home & Kitchen": 5248711,
+    "Sports & Outdoors": 3093280,
+    "Toys & Games": 1306563
+  },
+  "net_cents_by_month": {
+    "2025-01": 1393282,
+    "2025-02": 931945,
+    "2025-03": 1276094,
+    "2025-04": 1041946,
+    "2025-05": 1185384,
+    "2025-06": 1294701,
+    "2025-07": 1828742,
+    "2025-08": 1097898,
+    "2025-09": 1330613,
+    "2025-10": 1993163,
+    "2025-11": 3102912,
+    "2025-12": 2208997
+  },
+  "rounding": "line discount = (gross * bp + 5000) // 10000 (half-up to the cent)",
+  "seed": 2025,
+  "quality_test_injected_rows": 49
+}

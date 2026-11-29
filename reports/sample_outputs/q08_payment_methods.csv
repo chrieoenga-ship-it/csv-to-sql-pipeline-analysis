@@ -1,0 +1,5 @@
+payment_method,orders,share_of_all_orders_pct,completed_orders,completed_aov
+card,555,54.4,446,222.03
+paypal,272,26.7,215,220.13
+bank_transfer,114,11.2,89,255.06
+cash_on_delivery,79,7.7,60,296.7

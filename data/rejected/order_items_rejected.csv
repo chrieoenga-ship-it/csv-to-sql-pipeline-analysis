@@ -1,0 +1,21 @@
+source_row,record_key,error_codes,messages,order_id,line_number,product_id,quantity,unit_price,discount_rate
+1763,O09001|1,E_FK_ORDER,order O09001 was rejected,O09001,1,P001,1,59.90,
+1764,O09002|1,E_FK_ORDER,order O09002 was rejected,O09002,1,P001,1,59.90,
+1765,O09003|1,E_FK_ORDER,order O09003 was rejected,O09003,1,P001,1,59.90,
+1766,O09004|1,E_FK_ORDER,order O09004 was rejected,O09004,1,P001,1,59.90,
+1767,O09005|1,E_FK_ORDER,order O09005 was rejected,O09005,1,P001,1,59.90,
+1768,O09006|1,E_FK_ORDER,order O09006 was rejected,O09006,1,P001,1,59.90,
+1769,O09007|1,E_FK_ORDER,order O09007 was rejected,O09007,1,P001,1,59.90,
+1770,O09008|1,E_FK_ORDER,order O09008 was rejected,O09008,1,P001,1,59.90,
+1771,O99999|1,E_FK_ORDER,order O99999 does not exist,O99999,1,P001,1,59.90,
+1772,O09010|1,E_INVALID_QUANTITY,quantity 0 is outside 1-100,O09010,1,P002,0,79.00,
+1773,O09010|2,E_INVALID_QUANTITY,quantity 250 is outside 1-100,O09010,2,P002,250,79.00,
+1774,O09010|3,E_INVALID_QUANTITY,"quantity must be a whole number, got 1.5",O09010,3,P002,1.5,79.00,
+1775,O09010|4,E_INVALID_DISCOUNT,discount_rate 75% is outside 0-50%,O09010,4,P002,1,79.00,75%
+1776,O09010|5,E_INVALID_DISCOUNT,discount_rate 1.5 is ambiguous: use 0.10 or 10%,O09010,5,P002,1,79.00,1.5
+1777,O09010|6,E_MISSING_VALUE,unit_price is required,O09010,6,P002,1,,
+1778,O09010|7,E_FK_PRODUCT,product P999 does not exist,O09010,7,P999,1,10.00,
+1779,O09010|8,E_FK_PRODUCT,product P037 was rejected,O09010,8,P037,1,10.00,
+1780,O09010|9,E_INVALID_NUMBER,quantity 'x' is not a number,O09010,9,P003,x,34.90,
+1781,O00020|1,E_DUPLICATE_RECORD,exact duplicate of row 33,O00020,1,P035,2,39.00,0.15
+1782,O00020|1,E_DUPLICATE_KEY,order_id/line_number O00020|1 already used in row 33 with different values,O00020,1,P036,9,21.50,

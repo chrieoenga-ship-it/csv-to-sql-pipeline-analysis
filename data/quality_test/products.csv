@@ -1,0 +1,44 @@
+product_id,product_name,category,unit_price
+P001,Wireless Earbuds,Electronics,59.90
+P002,Bluetooth Speaker,Electronics,79.00
+P003,USB-C Charger 65W,Electronics,34.90
+P004,Noise-Cancelling Headphones,Electronics,219.00
+P005,4K Action Camera,Electronics,289.00
+P006,Mechanical Keyboard,Electronics,119.00
+P007,Chef's Knife 20cm,Home & Kitchen,64.50
+P008,Cast Iron Skillet,Home & Kitchen,42.00
+P009,French Press 1L,Home & Kitchen,€29.90
+P010,Electric Kettle,Home & Kitchen,49.00
+P011,Stand Mixer,Home & Kitchen,349.00
+P012,Linen Tea Towels (3),Home & Kitchen,18.50
+P013,Yoga Mat,Sports & Outdoors,32.00
+P014,Trail Running Shoes,Sports & Outdoors,129.00
+P015,Insulated Bottle 750ml,Sports & Outdoors,"24,90"
+P016,Camping Hammock,Sports & Outdoors,54.00
+P017,Adjustable Dumbbells,Sports & Outdoors,189.00 €
+P018,Cycling Gloves,Sports & Outdoors,22.50
+P019,Vitamin C Serum,Beauty and Personal Care,27.90
+P020,Electric Toothbrush,Beauty & Personal Care,89.00
+P021,Hair Dryer Ionic,Beauty and Personal Care,74.00
+P022,Shea Body Butter,beauty & personal care,14.90
+P023,Beard Trimmer,Beauty & Personal Care,"49,90"
+P024,SPF 50 Sunscreen,Beauty & Personal Care,16.50
+P025,Practical SQL Handbook,Books,39.90
+P026,Data Storytelling Guide,Books,29.00
+P027,Python for Analysts,Books,44.00
+P028,Cookbook: Weeknight Meals,Books,24.00
+P029,Field Guide to Birds,Books,19.90
+P030,Atlas of Travel,Books,34.50
+P031,Wooden Building Blocks,Toys & Games,36.00
+P032,Strategy Board Game,Toys & Games,44.90
+P033,1000-Piece Puzzle,Toys & Games,19.90
+P034,Remote Control Car,Toys & Games,69.00
+P035,Science Kit for Kids,Toys & Games,39.00
+P036,Plush Elephant,TOYS & GAMES,21.50
+P037,Desk Lamp,Home & Kitchen,-5.00
+P038,Phone Stand,Electronics,0
+P039,Garden Hose,Garden,25.00
+P040,Wireless Earbuds,Electronics,61.00
+P041,Travel Mug,Home & Kitchen,abc
+P042,Rowing Machine,Sports & Outdoors,7500.00
+PRD-43,Puzzle Box,Toys & Games,15.00

@@ -1,0 +1,5 @@
+value_tier,customers,average_orders,net_revenue,revenue_share_pct
+Q1 (top 25%),32,13.41,111617.17,59.7
+Q2,32,5.72,46831.33,25.1
+Q3,32,4.06,22873.06,12.2
+Q4 (bottom 25%),32,2.13,5535.21,3.0

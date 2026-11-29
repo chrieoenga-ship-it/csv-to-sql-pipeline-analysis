@@ -1,0 +1,13 @@
+category,product_name,rank_in_category,net_revenue,lead_over_next
+Beauty & Personal Care,Hair Dryer Ionic,1,6293.7,3145.06
+Beauty & Personal Care,Beard Trimmer,2,3148.64,580.99
+Books,Practical SQL Handbook,1,3361.53,651.13
+Books,Python for Analysts,2,2710.4,313.55
+Electronics,4K Action Camera,1,30879.65,13753.85
+Electronics,Noise-Cancelling Headphones,2,17125.8,9349.15
+Home & Kitchen,Stand Mixer,1,39977.95,34811.54
+Home & Kitchen,Chef's Knife 20cm,2,5166.41,2102.51
+Sports & Outdoors,Adjustable Dumbbells,1,17690.4,10937.25
+Sports & Outdoors,Trail Running Shoes,2,6753.15,4639.05
+Toys & Games,Strategy Board Game,1,3455.03,623.63
+Toys & Games,Science Kit for Kids,2,2831.4,495.75

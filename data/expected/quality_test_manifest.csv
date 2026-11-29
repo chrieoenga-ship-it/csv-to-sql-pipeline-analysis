@@ -1,0 +1,50 @@
+entity,source_row,record_key,expected_codes,reason
+customers,151,C0151,E_MISSING_VALUE,missing email
+customers,152,C0152,E_INVALID_EMAIL,invalid email
+customers,153,C0153,E_INVALID_COUNTRY,invalid country code
+customers,154,C0154,E_FUTURE_DATE,signup date in the future
+customers,155,C0155,E_INVALID_DATE,impossible date
+customers,156,C0156,E_MISSING_VALUE,missing first name
+customers,157,CUST157,E_INVALID_ID,badly formatted customer id
+customers,158,C0005,E_DUPLICATE_RECORD,exact duplicate of an existing customer
+customers,159,C0010,E_DUPLICATE_KEY,customer id reused with different values
+customers,160,C0158,E_DUPLICATE_EMAIL,email already used by another customer
+customers,161,C0159,E_MALFORMED_ROW,row has one value too many
+products,37,P037,E_INVALID_PRICE,negative price
+products,38,P038,E_INVALID_PRICE,zero price
+products,39,P039,E_INVALID_CATEGORY,unknown category
+products,40,P040,E_DUPLICATE_NAME,product name already used
+products,41,P041,E_INVALID_NUMBER,price is not a number
+products,42,P042,E_INVALID_PRICE,price above the configured maximum
+products,43,PRD-43,E_INVALID_ID,badly formatted product id
+orders,1021,O09001,E_FK_CUSTOMER,unknown customer
+orders,1022,O09002,E_FK_CUSTOMER,customer was rejected (missing email)
+orders,1023,O09003,E_INVALID_STATUS,unknown status
+orders,1024,O09004,E_INVALID_PAYMENT_METHOD,unknown payment method
+orders,1025,O09005,E_FUTURE_DATE,order date in the future
+orders,1026,O09006,E_ORDER_BEFORE_SIGNUP,order placed before the customer signed up
+orders,1027,O09007,E_DATE_OUT_OF_RANGE,order date before the data range
+orders,1028,O09008,E_MISSING_VALUE,missing status
+orders,1029,O09009,E_ORDER_NO_ITEMS,order with no order lines
+orders,1030,O09010,E_ORDER_NO_ITEMS,all of its lines are invalid
+orders,1031,O00010,E_DUPLICATE_RECORD,exact duplicate of an existing order
+order_items,1763,O09001|1,E_FK_ORDER,parent order O09001 was rejected
+order_items,1764,O09002|1,E_FK_ORDER,parent order O09002 was rejected
+order_items,1765,O09003|1,E_FK_ORDER,parent order O09003 was rejected
+order_items,1766,O09004|1,E_FK_ORDER,parent order O09004 was rejected
+order_items,1767,O09005|1,E_FK_ORDER,parent order O09005 was rejected
+order_items,1768,O09006|1,E_FK_ORDER,parent order O09006 was rejected
+order_items,1769,O09007|1,E_FK_ORDER,parent order O09007 was rejected
+order_items,1770,O09008|1,E_FK_ORDER,parent order O09008 was rejected
+order_items,1771,O99999|1,E_FK_ORDER,unknown order
+order_items,1772,O09010|1,E_INVALID_QUANTITY,quantity zero
+order_items,1773,O09010|2,E_INVALID_QUANTITY,quantity above maximum
+order_items,1774,O09010|3,E_INVALID_QUANTITY,fractional quantity
+order_items,1775,O09010|4,E_INVALID_DISCOUNT,discount above 50 %
+order_items,1776,O09010|5,E_INVALID_DISCOUNT,ambiguous discount
+order_items,1777,O09010|6,E_MISSING_VALUE,missing unit price
+order_items,1778,O09010|7,E_FK_PRODUCT,unknown product
+order_items,1779,O09010|8,E_FK_PRODUCT,product was rejected (negative price)
+order_items,1780,O09010|9,E_INVALID_NUMBER,quantity is not a number
+order_items,1781,O00020|1,E_DUPLICATE_RECORD,exact duplicate of an existing order line
+order_items,1782,O00020|1,E_DUPLICATE_KEY,order line key reused with different values
